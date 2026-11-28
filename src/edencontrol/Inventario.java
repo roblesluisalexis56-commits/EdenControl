@@ -1,5 +1,6 @@
 package edencontrol;
 
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -8,6 +9,8 @@ public class Inventario {
     private final List<ProductoMuebleria> productos = new ArrayList<>();
     private final List<Ubicacion> ubicaciones = new ArrayList<>();
     private final List<StockUbicacion> existencias = new ArrayList<>();
+
+    private final List<MovimientoInventario> movimientos = new ArrayList<>();
 
     public boolean registrarUbicacion(Ubicacion ubicacion) {
         if (ubicacion == null || buscarUbicacion(ubicacion.getCodigo()) != null) return false;
@@ -55,22 +58,52 @@ public class Inventario {
 
     public boolean ingresar(String producto, String ubicacion, int cantidad) {
         StockUbicacion s = buscarStock(producto, ubicacion);
-        return s != null && s.ingresar(cantidad);
+        if (s == null || cantidad <= 0 || cantidad > Integer.MAX_VALUE - s.getCantidadDisponible()) {
+            return false;
+        }
+        int antes = s.getCantidadDisponible();
+        IngresoStock movimiento = new IngresoStock(movimientos.size() + 1L, LocalDateTime.now(),
+                s.getProducto(), s.getUbicacion(), cantidad, antes, antes + cantidad);
+        if (!s.ingresar(cantidad)) return false;
+        movimientos.add(movimiento);
+        return true;
     }
 
     public boolean retirar(String producto, String ubicacion, int cantidad) {
         StockUbicacion s = buscarStock(producto, ubicacion);
-        return s != null && s.retirar(cantidad);
+        if (s == null || cantidad <= 0 || cantidad > s.getCantidadDisponible()) return false;
+        int antes = s.getCantidadDisponible();
+        RetiroStock movimiento = new RetiroStock(movimientos.size() + 1L, LocalDateTime.now(),
+                s.getProducto(), s.getUbicacion(), cantidad, antes, antes - cantidad);
+        if (!s.retirar(cantidad)) return false;
+        movimientos.add(movimiento);
+        return true;
     }
 
-    public int totalDisponible(String codigoProducto) {
-        int total = 0;
+    public long totalDisponible(String codigoProducto) {
+        long total = 0;
         for (StockUbicacion s : existencias) {
             if (codigoProducto != null && s.getProducto().getCodigo().equalsIgnoreCase(codigoProducto.trim())) {
                 total += s.getCantidadDisponible();
             }
         }
         return total;
+    }
+
+    public List<MovimientoInventario> listarMovimientos() {
+        return new ArrayList<>(movimientos);
+    }
+
+    public List<MovimientoInventario> buscarMovimientosPorProducto(String codigoProducto) {
+        List<MovimientoInventario> resultado = new ArrayList<>();
+        if (codigoProducto != null) {
+            for (MovimientoInventario m : movimientos) {
+                if (m.getProducto().getCodigo().equalsIgnoreCase(codigoProducto.trim())) {
+                    resultado.add(m);
+                }
+            }
+        }
+        return resultado;
     }
 
     public List<ProductoMuebleria> listarProductos() { return new ArrayList<>(productos); }

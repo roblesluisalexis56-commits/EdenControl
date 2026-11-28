@@ -8,11 +8,11 @@ public class StockUbicacion {
     private int cantidadDisponible;
     private int stockMinimo;
 
-    public StockUbicacion(ProductoMuebleria producto, Ubicacion ubicacion) {
+    StockUbicacion(ProductoMuebleria producto, Ubicacion ubicacion) {
         this(producto, ubicacion, 0, STOCK_MINIMO_PREDETERMINADO);
     }
 
-    public StockUbicacion(ProductoMuebleria producto, Ubicacion ubicacion,
+    StockUbicacion(ProductoMuebleria producto, Ubicacion ubicacion,
                           int cantidadInicial, int stockMinimo) {
         if (producto == null || ubicacion == null) {
             throw new IllegalArgumentException("Producto y ubicacion son obligatorios.");
@@ -31,18 +31,18 @@ public class StockUbicacion {
     public int getCantidadDisponible() { return cantidadDisponible; }
     public int getStockMinimo() { return stockMinimo; }
 
-    public void setStockMinimo(int minimo) {
+    void setStockMinimo(int minimo) {
         if (minimo < 0) throw new IllegalArgumentException("El minimo no puede ser negativo.");
         this.stockMinimo = minimo;
     }
 
-    public boolean ingresar(int cantidad) {
+    boolean ingresar(int cantidad) {
         if (cantidad <= 0 || cantidad > Integer.MAX_VALUE - cantidadDisponible) return false;
         cantidadDisponible += cantidad;
         return true;
     }
 
-    public boolean retirar(int cantidad) {
+    boolean retirar(int cantidad) {
         if (cantidad <= 0 || cantidad > cantidadDisponible) return false;
         cantidadDisponible -= cantidad;
         return true;

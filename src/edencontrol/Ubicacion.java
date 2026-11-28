@@ -16,6 +16,19 @@ public class Ubicacion {
         this.tipo = tipo.trim();
     }
 
+    protected static String obligatorio(String valor, String campo) {
+        if (valor == null || valor.isBlank()) {
+            throw new IllegalArgumentException("El campo " + campo + " es obligatorio.");
+        }
+        return valor.trim();
+    }
+
+    protected String datosBase() {
+        return codigo + " | " + nombre + " | " + tipo;
+    }
+
+    public String descripcion() { return datosBase(); }
+
     public String getCodigo() { return codigo; }
     public String getNombre() { return nombre; }
     public String getTipo() { return tipo; }

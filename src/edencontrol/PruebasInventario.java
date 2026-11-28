@@ -39,6 +39,67 @@ public class PruebasInventario {
         catch (IllegalArgumentException e) { invalido = true; }
         comprobar("CP-15 Minimo negativo rechazado", invalido);
         comprobar("CP-16 Stock constante en retiro fallido", g.buscarStock("ROP-001", "T1").getCantidadDisponible() == 1);
+        // Unidad II: especializacion, movimientos, relaciones y limites.
+        Tienda tienda = new Tienda("T3", "Tienda 3", "09:00 - 18:00");
+        Almacen almacen = new Almacen("AL2", "Almacen auxiliar", "Zona B");
+        comprobar("CP-17 Creacion de tienda", tienda.getTipo().equals("Tienda"));
+        comprobar("CP-18 Creacion de almacen", almacen.getTipo().equals("Almacen"));
+        try { tienda.setHorarioAtencion(" "); invalido = false; }
+        catch (IllegalArgumentException e) { invalido = true; }
+        comprobar("CP-19 Validacion de horario", invalido && tienda.getHorarioAtencion().equals("09:00 - 18:00"));
+        try { almacen.setZonaAlmacenamiento(null); invalido = false; }
+        catch (IllegalArgumentException e) { invalido = true; }
+        comprobar("CP-20 Validacion de zona", invalido && almacen.getZonaAlmacenamiento().equals("Zona B"));
+        comprobar("CP-21 Atributos heredados", tienda.getCodigo().equals("T3") && almacen.getNombre().equals("Almacen auxiliar"));
+        comprobar("CP-22 Descripcion de tienda", tienda.descripcion().contains("Horario: 09:00 - 18:00"));
+        comprobar("CP-23 Descripcion de almacen", almacen.descripcion().contains("Zona: Zona B"));
+
+        // Las pruebas originales realizaron dos ingresos y un retiro exitosos.
+        MovimientoInventario entrada = g.listarMovimientos().get(0);
+        MovimientoInventario salida = g.listarMovimientos().get(2);
+        comprobar("CP-24 Movimiento de ingreso", entrada instanceof IngresoStock && entrada.getTipo().equals("INGRESO"));
+        comprobar("CP-25 Movimiento de retiro", salida instanceof RetiroStock && salida.getTipo().equals("RETIRO"));
+        comprobar("CP-26 Stock anterior", entrada.getStockAnterior() == 0 && salida.getStockAnterior() == 2);
+        comprobar("CP-27 Stock posterior", entrada.getStockPosterior() == 2 && salida.getStockPosterior() == 1);
+        int n = g.listarMovimientos().size();
+        comprobar("CP-28 Rechazos sin historial", n == 3 && !g.ingresar("SIN", "T1", 1)
+                && !g.retirar("ROP-001", "T1", 0) && g.listarMovimientos().size() == n
+                && g.buscarStock("ROP-001", "T1").getCantidadDisponible() == 1);
+        ProductoMuebleria otro = new ProductoMuebleria("MES-001", "Mesa", "Comedor", "Blanco", 100, 200);
+        boolean otroRegistrado = g.registrarProducto(otro) && g.ingresar("MES-001", "T2", 4);
+        comprobar("CP-29 Filtro por producto", otroRegistrado && g.buscarMovimientosPorProducto(" rop-001 ").size() == 3
+                && g.buscarMovimientosPorProducto("MES-001").size() == 1);
+        boolean consecutivos = true;
+        long esperado = 1;
+        for (MovimientoInventario m : g.listarMovimientos()) {
+            if (m.getNumero() != esperado++) consecutivos = false;
+        }
+        comprobar("CP-30 Numeracion consecutiva", consecutivos && esperado == 5);
+        comprobar("CP-31 Fecha y hora registrada", entrada.getFechaHora() != null && salida.getFechaHora() != null);
+        comprobar("CP-32 Detalle de ingreso", entrada.detalle().endsWith("Entrada"));
+        comprobar("CP-33 Detalle de retiro", salida.detalle().endsWith("Salida"));
+        StockUbicacion stock = g.buscarStock("ROP-001", "T1");
+        comprobar("CP-34 Asociacion producto-stock", stock.getProducto() == p);
+        comprobar("CP-35 Asociacion ubicacion-stock", stock.getUbicacion() == g.buscarUbicacion("T1"));
+        comprobar("CP-36 Agregacion de producto externo", otroRegistrado && g.buscarProducto("MES-001") == otro);
+        int registros = g.listarExistencias().size();
+        g.listarExistencias().clear();
+        comprobar("CP-37 Existencias creadas y administradas internamente", registros == 6
+                && g.listarExistencias().size() == registros && g.buscarStock("ROP-001", "T1") == stock);
+        comprobar("CP-38 Nueva ubicacion genera existencias", g.registrarUbicacion(tienda)
+                && g.listarExistencias().size() == registros + 2
+                && g.buscarStock("ROP-001", "T3").getCantidadDisponible() == 0
+                && g.buscarStock("MES-001", "T3").getCantidadDisponible() == 0);
+        Inventario limite = new Inventario();
+        limite.registrarProducto(p);
+        limite.registrarUbicacion(tienda);
+        limite.registrarUbicacion(almacen);
+        comprobar("CP-39 Total sin desbordamiento", limite.ingresar("ROP-001", "T3", Integer.MAX_VALUE)
+                && limite.ingresar("ROP-001", "AL2", 2)
+                && limite.totalDisponible("ROP-001") == (long) Integer.MAX_VALUE + 2);
+        comprobar("CP-40 Ingreso que desborda rechazado", !limite.ingresar("ROP-001", "T3", 1)
+                && limite.buscarStock("ROP-001", "T3").getCantidadDisponible() == Integer.MAX_VALUE
+                && limite.listarMovimientos().size() == 2);
         System.out.println("--------------------------------");
         System.out.println("TOTAL: " + (aprobadas + fallidas) + " | CUMPLE: " + aprobadas + " | FALLA: " + fallidas);
         if (fallidas > 0) System.exit(1);

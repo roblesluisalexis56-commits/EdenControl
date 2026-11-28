@@ -1,39 +1,48 @@
 package edencontrol;
 
 import java.util.Locale;
+import java.util.List;
 import java.util.Scanner;
 
-/** Menus de consola y entradas del usuario: primer avance, Unidad I. */
+/** Menus de consola y entradas del usuario: segundo avance, Unidad II. */
 public class main {
     private static final Scanner TECLADO = new Scanner(System.in);
     private static final Inventario INVENTARIO = new Inventario();
 
     public static void main(String[] args) {
         cargarDatosDemostracion();
-        System.out.println("EDEN CONTROL - UNIDAD I - DATOS FICTICIOS EN MEMORIA");
+        System.out.println("EDEN CONTROL - UNIDAD II - DATOS FICTICIOS EN MEMORIA");
         System.out.println("Este prototipo no registra ventas ni conserva datos al cerrar.");
         int opcion;
         do {
             mostrarMenu();
-            opcion = leerEntero("Seleccione una opcion: ");
-            switch (opcion) {
-                case 1 -> registrarProducto();
-                case 2 -> mostrarCatalogo();
-                case 3 -> buscarProducto();
-                case 4 -> consultarStock();
-                case 5 -> modificarExistencias(true);
-                case 6 -> modificarExistencias(false);
-                case 7 -> mostrarAlertas();
-                case 0 -> System.out.println("Fin de EDEN CONTROL.");
-                default -> System.out.println("Opcion fuera del menu. Intente nuevamente.");
+            try {
+                opcion = leerEntero("Seleccione una opcion: ");
+                switch (opcion) {
+                    case 1 -> registrarProducto();
+                    case 2 -> mostrarCatalogo();
+                    case 3 -> buscarProducto();
+                    case 4 -> consultarStock();
+                    case 5 -> modificarExistencias(true);
+                    case 6 -> modificarExistencias(false);
+                    case 7 -> mostrarAlertas();
+                    case 8 -> registrarUbicacion();
+                    case 9 -> mostrarMovimientos(INVENTARIO.listarMovimientos());
+                    case 10 -> consultarMovimientosPorProducto();
+                    case 0 -> System.out.println("Fin de EDEN CONTROL.");
+                    default -> System.out.println("Opcion fuera del menu. Intente nuevamente.");
+                }
+            } catch (java.util.NoSuchElementException e) {
+                System.out.println("Fin de la entrada.");
+                return;
             }
         } while (opcion != 0);
     }
 
     private static void cargarDatosDemostracion() {
-        INVENTARIO.registrarUbicacion(new Ubicacion("T1", "Tienda 1", "Tienda"));
-        INVENTARIO.registrarUbicacion(new Ubicacion("T2", "Tienda 2", "Tienda"));
-        INVENTARIO.registrarUbicacion(new Ubicacion("ALM", "Almacen - segundo piso", "Almacen"));
+        INVENTARIO.registrarUbicacion(new Tienda("T1", "Tienda 1", "09:00 - 18:00"));
+        INVENTARIO.registrarUbicacion(new Tienda("T2", "Tienda 2", "09:00 - 18:00"));
+        INVENTARIO.registrarUbicacion(new Almacen("ALM", "Almacen - segundo piso", "Segundo piso"));
         INVENTARIO.registrarProducto(new ProductoMuebleria("ROP-001", "Ropero dos puertas", "Almacenamiento", "Nogal", "Melamina", 380, 550));
         INVENTARIO.registrarProducto(new ProductoMuebleria("COM-001", "Juego de comedor", "Comedor", "Marron", 800, 1090));
         INVENTARIO.registrarProducto(new ProductoMuebleria("COL-001", "Colchon 2 plazas", "Descanso", "Blanco", "Espuma", 250, 390));
@@ -45,16 +54,23 @@ public class main {
 
     private static void mostrarMenu() {
         System.out.println("\n==================================================");
-        System.out.println("             EDEN CONTROL - UNIDAD I");
+        System.out.println("                  EDEN CONTROL");
+        System.out.println("           SISTEMA DE INVENTARIO v2.0");
         System.out.println("==================================================");
-        System.out.println("  1. Registrar un mueble");
-        System.out.println("  2. Consultar catalogo");
-        System.out.println("  3. Buscar mueble por codigo");
-        System.out.println("  4. Consultar stock por ubicacion");
-        System.out.println("  5. Registrar ingreso de unidades");
-        System.out.println("  6. Registrar retiro de unidades");
-        System.out.println("  7. Reporte de stock bajo");
-        System.out.println("  0. Salir");
+        System.out.println("  CATALOGO DE PRODUCTOS");
+        System.out.println("  [01] Registrar mueble");
+        System.out.println("  [02] Consultar catalogo");
+        System.out.println("  [03] Buscar mueble por codigo");
+        System.out.println("\n  GESTION DE EXISTENCIAS");
+        System.out.println("  [04] Consultar stock por ubicacion");
+        System.out.println("  [05] Registrar ingreso de unidades");
+        System.out.println("  [06] Registrar retiro de unidades");
+        System.out.println("  [07] Reporte de stock bajo");
+        System.out.println("\n  UBICACIONES Y MOVIMIENTOS");
+        System.out.println("  [08] Registrar ubicacion");
+        System.out.println("  [09] Historial de movimientos");
+        System.out.println("  [10] Movimientos por producto");
+        System.out.println("\n  [00] Salir");
         System.out.println("--------------------------------------------------");
     }
 
@@ -146,6 +162,7 @@ public class main {
         for (Ubicacion ubicacion : INVENTARIO.listarUbicaciones()) {
             StockUbicacion registro = INVENTARIO.buscarStock(producto.getCodigo(), ubicacion.getCodigo());
             System.out.printf("%-26s | %3d unidades%n", ubicacion.getNombre(), registro.getCantidadDisponible());
+            System.out.println("  " + ubicacion.descripcion());
         }
         System.out.println("TOTAL DISPONIBLE: " + INVENTARIO.totalDisponible(producto.getCodigo()));
     }
@@ -153,7 +170,10 @@ public class main {
     private static void modificarExistencias(boolean ingreso) {
         System.out.println(ingreso ? "\n-- INGRESO DE UNIDADES --" : "\n-- RETIRO DE UNIDADES --");
         String codigo = leerTexto("Codigo del producto: ");
-        String ubicacion = leerTexto("Ubicacion (T1 / T2 / ALM): ");
+        for (Ubicacion u : INVENTARIO.listarUbicaciones()) {
+            System.out.println("  " + u.descripcion());
+        }
+        String ubicacion = leerTexto("Codigo de ubicacion: ");
         StockUbicacion registro = INVENTARIO.buscarStock(codigo, ubicacion);
         if (registro == null) {
             System.out.println("Operacion rechazada: producto o ubicacion inexistente.");
@@ -164,7 +184,7 @@ public class main {
         boolean aceptado = ingreso ? INVENTARIO.ingresar(codigo, ubicacion, cantidad)
                                    : INVENTARIO.retirar(codigo, ubicacion, cantidad);
         if (!aceptado) {
-            System.out.println("Operacion rechazada: cantidad invalida o stock insuficiente.");
+            System.out.println("Operacion rechazada: cantidad invalida, stock insuficiente o limite excedido.");
             System.out.println("Stock sin cambios: " + antes + " unidades.");
             return;
         }
@@ -186,5 +206,58 @@ public class main {
         if (!hayAlertas) {
             System.out.println("No se encontraron alertas.");
         }
+    }
+
+    private static void registrarUbicacion() {
+        System.out.println("\n-- REGISTRO DE UBICACION --");
+        String codigo = leerTexto("Codigo: ");
+        if (INVENTARIO.buscarUbicacion(codigo) != null) {
+            System.out.println("Registro rechazado: codigo repetido.");
+            return;
+        }
+        String nombre = leerTexto("Nombre: ");
+        int tipo = leerEntero("Tipo (1 = Tienda / 2 = Almacen): ");
+        try {
+            Ubicacion nueva;
+            if (tipo == 1) {
+                nueva = new Tienda(codigo, nombre, leerTexto("Horario de atencion: "));
+            } else if (tipo == 2) {
+                nueva = new Almacen(codigo, nombre, leerTexto("Zona de almacenamiento: "));
+            } else {
+                System.out.println("Registro rechazado: tipo invalido.");
+                return;
+            }
+            if (INVENTARIO.registrarUbicacion(nueva)) {
+                System.out.println("Ubicacion registrada correctamente.");
+                System.out.println(nueva.descripcion());
+            } else {
+                System.out.println("Registro rechazado: codigo repetido.");
+            }
+        } catch (IllegalArgumentException e) {
+            System.out.println("Registro rechazado: " + e.getMessage());
+        }
+    }
+
+    private static void mostrarMovimientos(List<MovimientoInventario> movimientos) {
+        System.out.println("\n-- HISTORIAL DE MOVIMIENTOS --");
+        if (movimientos.isEmpty()) {
+            System.out.println("No hay movimientos registrados.");
+            return;
+        }
+        System.out.println("Nro  | Fecha y hora         | Tipo     | Producto | Lugar  | Cant. | Antes -> Despues | Detalle");
+        for (MovimientoInventario movimiento : movimientos) {
+            System.out.println(movimiento.detalle());
+        }
+        System.out.println("Total de movimientos: " + movimientos.size());
+    }
+
+    private static void consultarMovimientosPorProducto() {
+        System.out.println("\n-- MOVIMIENTOS POR PRODUCTO --");
+        String codigo = leerTexto("Codigo del producto: ");
+        if (INVENTARIO.buscarProducto(codigo) == null) {
+            System.out.println("Producto inexistente.");
+            return;
+        }
+        mostrarMovimientos(INVENTARIO.buscarMovimientosPorProducto(codigo));
     }
 }
