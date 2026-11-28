@@ -1,0 +1,3083 @@
+{
+	"_type": "Project",
+	"_id": "xWDZrMozOmLfU9fKHG9l",
+	"name": "EDEN CONTROL - Unidad I",
+	"ownedElements": [
+		{
+			"_type": "UMLModel",
+			"_id": "h2ULrynxk9OhRSA1PYez",
+			"_parent": {
+				"$ref": "xWDZrMozOmLfU9fKHG9l"
+			},
+			"name": "Modelo inicial - Unidad I",
+			"ownedElements": [
+				{
+					"_type": "UMLClassDiagram",
+					"_id": "h3/RlNTlOQ3zcTf7NYZ1",
+					"_parent": {
+						"$ref": "h2ULrynxk9OhRSA1PYez"
+					},
+					"name": "Clases principales de la Unidad I",
+					"defaultDiagram": true,
+					"ownedViews": [
+						{
+							"_type": "UMLClassView",
+							"_id": "3/RTdMXCCScuAuc4jrzN",
+							"_parent": {
+								"$ref": "h3/RlNTlOQ3zcTf7NYZ1"
+							},
+							"model": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"subViews": [
+								{
+									"_type": "UMLReceptionCompartmentView",
+									"_id": "AAAAAAGhaSjCla4Tc0o=",
+									"_parent": {
+										"$ref": "3/RTdMXCCScuAuc4jrzN"
+									},
+									"model": {
+										"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"width": 10,
+									"height": 10
+								},
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "EFqIDfGN+Qj//vrRFlX+",
+									"_parent": {
+										"$ref": "3/RTdMXCCScuAuc4jrzN"
+									},
+									"model": {
+										"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "1u/R2wg0sbA50mY7VZZ3",
+											"_parent": {
+												"$ref": "EFqIDfGN+Qj//vrRFlX+"
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"left": 58,
+											"top": 65,
+											"width": 583,
+											"height": 13,
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "LabelView",
+											"_id": "HDfZKAsczpYWhQBU9QFL",
+											"_parent": {
+												"$ref": "EFqIDfGN+Qj//vrRFlX+"
+											},
+											"font": "Arial;13;1",
+											"left": 57,
+											"top": 69,
+											"width": 828.734375,
+											"height": 13,
+											"text": "ProductoMuebleria"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "EyFrzRBl2Aw+LKfNqqQU",
+											"_parent": {
+												"$ref": "EFqIDfGN+Qj//vrRFlX+"
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"left": 58,
+											"top": 65,
+											"width": 583,
+											"height": 13,
+											"text": "(from Modelo inicial - Unidad I)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "LabelView",
+											"_id": "l9lEFRKk71NEbhoItcnZ",
+											"_parent": {
+												"$ref": "EFqIDfGN+Qj//vrRFlX+"
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"left": 58,
+											"top": 65,
+											"width": 583,
+											"height": 13,
+											"horizontalAlignment": 0
+										}
+									],
+									"font": "Arial;13;0",
+									"left": 52,
+									"top": 62,
+									"width": 838.734375,
+									"height": 25,
+									"stereotypeLabel": {
+										"$ref": "1u/R2wg0sbA50mY7VZZ3"
+									},
+									"nameLabel": {
+										"$ref": "HDfZKAsczpYWhQBU9QFL"
+									},
+									"namespaceLabel": {
+										"$ref": "EyFrzRBl2Aw+LKfNqqQU"
+									},
+									"propertyLabel": {
+										"$ref": "l9lEFRKk71NEbhoItcnZ"
+									}
+								},
+								{
+									"_type": "UMLAttributeCompartmentView",
+									"_id": "mKknC/rXfD2iM3KN2waC",
+									"_parent": {
+										"$ref": "3/RTdMXCCScuAuc4jrzN"
+									},
+									"model": {
+										"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+									},
+									"subViews": [
+										{
+											"_type": "UMLAttributeView",
+											"_id": "qk+WC3aTAoCh+zmwFXUc",
+											"_parent": {
+												"$ref": "mKknC/rXfD2iM3KN2waC"
+											},
+											"model": {
+												"$ref": "ptZ03AQZyjYflsC8TqIH"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 92,
+											"width": 828.734375,
+											"height": 13,
+											"text": "-codigo: String {readOnly}",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "5bQ29IUMhVdZca/fpSmy",
+											"_parent": {
+												"$ref": "mKknC/rXfD2iM3KN2waC"
+											},
+											"model": {
+												"$ref": "XE54+o9qdHJ+7zXNna/j"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 107,
+											"width": 828.734375,
+											"height": 13,
+											"text": "-nombre: String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "INKxXsSgIoJ/kFktSKjo",
+											"_parent": {
+												"$ref": "mKknC/rXfD2iM3KN2waC"
+											},
+											"model": {
+												"$ref": "of8nPx7uD9dlsT7KDl41"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 122,
+											"width": 828.734375,
+											"height": 13,
+											"text": "-categoria: String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "BgtVg4Wd/MpwWnYvHOxd",
+											"_parent": {
+												"$ref": "mKknC/rXfD2iM3KN2waC"
+											},
+											"model": {
+												"$ref": "zc1R2QXSJ1YJwQpaKTpQ"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 137,
+											"width": 828.734375,
+											"height": 13,
+											"text": "-color: String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "3/YQiafPYHAHXkIcsnhh",
+											"_parent": {
+												"$ref": "mKknC/rXfD2iM3KN2waC"
+											},
+											"model": {
+												"$ref": "5SmCSphzXfmbxIObqzEH"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 152,
+											"width": 828.734375,
+											"height": 13,
+											"text": "-material: String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "qF7z3Uz2lrQ0PLYJhxCV",
+											"_parent": {
+												"$ref": "mKknC/rXfD2iM3KN2waC"
+											},
+											"model": {
+												"$ref": "vpSdtAO+YyDcJNOSd5XD"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 167,
+											"width": 828.734375,
+											"height": 13,
+											"text": "-precioCompra: double",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "Fd03XU8l2vv0gvJVBWrM",
+											"_parent": {
+												"$ref": "mKknC/rXfD2iM3KN2waC"
+											},
+											"model": {
+												"$ref": "fGjmf1LXM1iC02nx/639"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 182,
+											"width": 828.734375,
+											"height": 13,
+											"text": "-precioVenta: double",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "JKiVAPAjqpgyia2nt2F9",
+											"_parent": {
+												"$ref": "mKknC/rXfD2iM3KN2waC"
+											},
+											"model": {
+												"$ref": "5wEnToCr4JTujd4cNzwC"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 197,
+											"width": 828.734375,
+											"height": 13,
+											"underline": true,
+											"text": "-totalInstancias: int",
+											"horizontalAlignment": 0
+										}
+									],
+									"font": "Arial;13;0",
+									"left": 52,
+									"top": 87,
+									"width": 838.734375,
+									"height": 128
+								},
+								{
+									"_type": "UMLOperationCompartmentView",
+									"_id": "BuLwORbsdAx5eROC37iz",
+									"_parent": {
+										"$ref": "3/RTdMXCCScuAuc4jrzN"
+									},
+									"model": {
+										"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+									},
+									"subViews": [
+										{
+											"_type": "UMLOperationView",
+											"_id": "jotP2cL3pV/5JHxiCSqB",
+											"_parent": {
+												"$ref": "BuLwORbsdAx5eROC37iz"
+											},
+											"model": {
+												"$ref": "HQ+r+7wnlMRNN/J7EwXc"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 220,
+											"width": 828.734375,
+											"height": 13,
+											"text": "+ProductoMuebleria(codigo: String, nombre: String, categoria: String, color: String, material: String, precioCompra: double, precioVenta: double)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "8LdCgK4R3x55Y+uMUiOB",
+											"_parent": {
+												"$ref": "BuLwORbsdAx5eROC37iz"
+											},
+											"model": {
+												"$ref": "vP26HH3+/TcW1O4APRrK"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 235,
+											"width": 828.734375,
+											"height": 13,
+											"text": "+ProductoMuebleria(codigo: String, nombre: String, categoria: String, color: String, precioCompra: double, precioVenta: double)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "K6pxGFz9aHlDRjG6xbSx",
+											"_parent": {
+												"$ref": "BuLwORbsdAx5eROC37iz"
+											},
+											"model": {
+												"$ref": "zehpo4vPdzsuA8rFaXH5"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 250,
+											"width": 828.734375,
+											"height": 13,
+											"text": "+getCodigo(): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "fdRajfAFhlluJnbktW2N",
+											"_parent": {
+												"$ref": "BuLwORbsdAx5eROC37iz"
+											},
+											"model": {
+												"$ref": "5jP+8xuoRwE18BZild2B"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 265,
+											"width": 828.734375,
+											"height": 13,
+											"text": "+getNombre(): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "LHOhKCTDyLBllxxSG+8D",
+											"_parent": {
+												"$ref": "BuLwORbsdAx5eROC37iz"
+											},
+											"model": {
+												"$ref": "TkkOkT90u/D1FeUrQ14L"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 280,
+											"width": 828.734375,
+											"height": 13,
+											"text": "+getCategoria(): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "n9lBPy4tLaSrU9ot7ilZ",
+											"_parent": {
+												"$ref": "BuLwORbsdAx5eROC37iz"
+											},
+											"model": {
+												"$ref": "mbW++zjaUrzSLXDeqXVi"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 295,
+											"width": 828.734375,
+											"height": 13,
+											"text": "+getColor(): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "8ufvnnHDshuVKd7ju4pk",
+											"_parent": {
+												"$ref": "BuLwORbsdAx5eROC37iz"
+											},
+											"model": {
+												"$ref": "PugpIpSCdNVS+8aty86K"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 310,
+											"width": 828.734375,
+											"height": 13,
+											"text": "+getMaterial(): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "v1xVYwXW7o6TUWvxGglq",
+											"_parent": {
+												"$ref": "BuLwORbsdAx5eROC37iz"
+											},
+											"model": {
+												"$ref": "V3uqf/2Y5guP2vJxFTnq"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 325,
+											"width": 828.734375,
+											"height": 13,
+											"text": "+getPrecioCompra(): double",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "Qcf/+eXtxQFoQH5rX0nG",
+											"_parent": {
+												"$ref": "BuLwORbsdAx5eROC37iz"
+											},
+											"model": {
+												"$ref": "YfSNMTXalTyQIjttgIVq"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 340,
+											"width": 828.734375,
+											"height": 13,
+											"text": "+getPrecioVenta(): double",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "fMTJHeqPNwNaUNPGa9OP",
+											"_parent": {
+												"$ref": "BuLwORbsdAx5eROC37iz"
+											},
+											"model": {
+												"$ref": "zxfMErGWmHXGXGybNDbC"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 355,
+											"width": 828.734375,
+											"height": 13,
+											"underline": true,
+											"text": "+getTotalInstancias(): int",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "UqmHI4RRAE//vzfMMbsT",
+											"_parent": {
+												"$ref": "BuLwORbsdAx5eROC37iz"
+											},
+											"model": {
+												"$ref": "qBXQ3ffUwD+vSdS/Nktc"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 370,
+											"width": 828.734375,
+											"height": 13,
+											"text": "+setPrecioVenta(nuevoPrecio: double)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "WBnWTXoEzpRyCrIDSJfp",
+											"_parent": {
+												"$ref": "BuLwORbsdAx5eROC37iz"
+											},
+											"model": {
+												"$ref": "JeEbtRlj8NUoS3B4m8N1"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 385,
+											"width": 828.734375,
+											"height": 13,
+											"text": "+ficha(): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "baEoVVIZope/zod3TrXm",
+											"_parent": {
+												"$ref": "BuLwORbsdAx5eROC37iz"
+											},
+											"model": {
+												"$ref": "HF3RIZ1FJ4TPtkkSIXzp"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 400,
+											"width": 828.734375,
+											"height": 13,
+											"underline": true,
+											"text": "-obligatorio(valor: String, campo: String): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "ZQJYWpi4mk7zrcVkHuK8",
+											"_parent": {
+												"$ref": "BuLwORbsdAx5eROC37iz"
+											},
+											"model": {
+												"$ref": "VecrRDbWIX88n0HoZhGZ"
+											},
+											"font": "Arial;13;0",
+											"left": 57,
+											"top": 415,
+											"width": 828.734375,
+											"height": 13,
+											"underline": true,
+											"text": "-validarPrecio(valor: double)",
+											"horizontalAlignment": 0
+										}
+									],
+									"font": "Arial;13;0",
+									"left": 52,
+									"top": 215,
+									"width": 838.734375,
+									"height": 218
+								},
+								{
+									"_type": "UMLTemplateParameterCompartmentView",
+									"_id": "cFQ326Bi/emlIJLcS6x3",
+									"_parent": {
+										"$ref": "3/RTdMXCCScuAuc4jrzN"
+									},
+									"model": {
+										"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 52,
+									"top": 62,
+									"width": 10,
+									"height": 10
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 52,
+							"top": 62,
+							"width": 837.734375,
+							"height": 378,
+							"nameCompartment": {
+								"$ref": "EFqIDfGN+Qj//vrRFlX+"
+							},
+							"attributeCompartment": {
+								"$ref": "mKknC/rXfD2iM3KN2waC"
+							},
+							"operationCompartment": {
+								"$ref": "BuLwORbsdAx5eROC37iz"
+							},
+							"receptionCompartment": {
+								"$ref": "AAAAAAGhaSjCla4Tc0o="
+							},
+							"templateParameterCompartment": {
+								"$ref": "cFQ326Bi/emlIJLcS6x3"
+							}
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "2s45xPquPF02o1TowtMz",
+							"_parent": {
+								"$ref": "h3/RlNTlOQ3zcTf7NYZ1"
+							},
+							"model": {
+								"$ref": "SKgyLaqJn4x5QExeAGxD"
+							},
+							"subViews": [
+								{
+									"_type": "UMLReceptionCompartmentView",
+									"_id": "AAAAAAGhaSjCma4/ekQ=",
+									"_parent": {
+										"$ref": "2s45xPquPF02o1TowtMz"
+									},
+									"model": {
+										"$ref": "SKgyLaqJn4x5QExeAGxD"
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 228,
+									"top": 394,
+									"width": 10,
+									"height": 10
+								},
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "qjosii240q0NQfzVV8vQ",
+									"_parent": {
+										"$ref": "2s45xPquPF02o1TowtMz"
+									},
+									"model": {
+										"$ref": "SKgyLaqJn4x5QExeAGxD"
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "Sp0/0s5zwEsDdNGLUDo9",
+											"_parent": {
+												"$ref": "qjosii240q0NQfzVV8vQ"
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"left": 1178,
+											"top": 853,
+											"width": 483,
+											"height": 13,
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "LabelView",
+											"_id": "2WFN91ic3lozxnAL4XXI",
+											"_parent": {
+												"$ref": "qjosii240q0NQfzVV8vQ"
+											},
+											"font": "Arial;13;1",
+											"left": 949,
+											"top": 463,
+											"width": 767,
+											"height": 13,
+											"text": "Ubicacion"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "yFxS8JH8MMxXjlAVwR0/",
+											"_parent": {
+												"$ref": "qjosii240q0NQfzVV8vQ"
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"left": 1178,
+											"top": 853,
+											"width": 483,
+											"height": 13,
+											"text": "(from Modelo inicial - Unidad I)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "LabelView",
+											"_id": "zgMhO+gj3w8Pi9nmy8tz",
+											"_parent": {
+												"$ref": "qjosii240q0NQfzVV8vQ"
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"left": 1178,
+											"top": 853,
+											"width": 483,
+											"height": 13,
+											"horizontalAlignment": 0
+										}
+									],
+									"font": "Arial;13;0",
+									"left": 944,
+									"top": 456,
+									"width": 777,
+									"height": 25,
+									"stereotypeLabel": {
+										"$ref": "Sp0/0s5zwEsDdNGLUDo9"
+									},
+									"nameLabel": {
+										"$ref": "2WFN91ic3lozxnAL4XXI"
+									},
+									"namespaceLabel": {
+										"$ref": "yFxS8JH8MMxXjlAVwR0/"
+									},
+									"propertyLabel": {
+										"$ref": "zgMhO+gj3w8Pi9nmy8tz"
+									}
+								},
+								{
+									"_type": "UMLAttributeCompartmentView",
+									"_id": "mAHAmL7MVpvq1NQRAN1z",
+									"_parent": {
+										"$ref": "2s45xPquPF02o1TowtMz"
+									},
+									"model": {
+										"$ref": "SKgyLaqJn4x5QExeAGxD"
+									},
+									"subViews": [
+										{
+											"_type": "UMLAttributeView",
+											"_id": "V2VxF/BF3teR2y7muMwo",
+											"_parent": {
+												"$ref": "mAHAmL7MVpvq1NQRAN1z"
+											},
+											"model": {
+												"$ref": "Bv8Hw3Wtzc/UNtXrk+H2"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 486,
+											"width": 767,
+											"height": 13,
+											"text": "-codigo: String {readOnly}",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "LiOz7VtckTpIB1AlBT4R",
+											"_parent": {
+												"$ref": "mAHAmL7MVpvq1NQRAN1z"
+											},
+											"model": {
+												"$ref": "f3aDtkOSi0yqhJhu56E0"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 501,
+											"width": 767,
+											"height": 13,
+											"text": "-nombre: String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "JwHDoOhiPbej9+2epO7J",
+											"_parent": {
+												"$ref": "mAHAmL7MVpvq1NQRAN1z"
+											},
+											"model": {
+												"$ref": "SKflBKFS4owffKqutPRN"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 516,
+											"width": 767,
+											"height": 13,
+											"text": "-tipo: String",
+											"horizontalAlignment": 0
+										}
+									],
+									"font": "Arial;13;0",
+									"left": 944,
+									"top": 481,
+									"width": 777,
+									"height": 53
+								},
+								{
+									"_type": "UMLOperationCompartmentView",
+									"_id": "7UA/pISy+6ZOWH3tI5os",
+									"_parent": {
+										"$ref": "2s45xPquPF02o1TowtMz"
+									},
+									"model": {
+										"$ref": "SKgyLaqJn4x5QExeAGxD"
+									},
+									"subViews": [
+										{
+											"_type": "UMLOperationView",
+											"_id": "uElPnSY+WxFfqEYVOGo+",
+											"_parent": {
+												"$ref": "7UA/pISy+6ZOWH3tI5os"
+											},
+											"model": {
+												"$ref": "Pt4RVdFVfhWLchk0NY92"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 539,
+											"width": 767,
+											"height": 13,
+											"text": "+Ubicacion(codigo: String, nombre: String, tipo: String)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "akcifYJFO8Zn4szQS8Ba",
+											"_parent": {
+												"$ref": "7UA/pISy+6ZOWH3tI5os"
+											},
+											"model": {
+												"$ref": "otK4ST7TgqVQXt9Xo94P"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 554,
+											"width": 767,
+											"height": 13,
+											"text": "+getCodigo(): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "53lMXg4fOvNHV76C5RAD",
+											"_parent": {
+												"$ref": "7UA/pISy+6ZOWH3tI5os"
+											},
+											"model": {
+												"$ref": "dFNn0hOS395TGRCdRK8P"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 569,
+											"width": 767,
+											"height": 13,
+											"text": "+getNombre(): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "QjSzuTJDxuF3JGDJIhNO",
+											"_parent": {
+												"$ref": "7UA/pISy+6ZOWH3tI5os"
+											},
+											"model": {
+												"$ref": "BKzL4G4EjOdHF21mgVnb"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 584,
+											"width": 767,
+											"height": 13,
+											"text": "+getTipo(): String",
+											"horizontalAlignment": 0
+										}
+									],
+									"font": "Arial;13;0",
+									"left": 944,
+									"top": 534,
+									"width": 777,
+									"height": 68
+								},
+								{
+									"_type": "UMLTemplateParameterCompartmentView",
+									"_id": "ENojwW0E1nKPnOhzyOuN",
+									"_parent": {
+										"$ref": "2s45xPquPF02o1TowtMz"
+									},
+									"model": {
+										"$ref": "SKgyLaqJn4x5QExeAGxD"
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 944,
+									"top": 456,
+									"width": 10,
+									"height": 10
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 944,
+							"top": 456,
+							"width": 776,
+							"height": 288,
+							"nameCompartment": {
+								"$ref": "qjosii240q0NQfzVV8vQ"
+							},
+							"attributeCompartment": {
+								"$ref": "mAHAmL7MVpvq1NQRAN1z"
+							},
+							"operationCompartment": {
+								"$ref": "7UA/pISy+6ZOWH3tI5os"
+							},
+							"receptionCompartment": {
+								"$ref": "AAAAAAGhaSjCma4/ekQ="
+							},
+							"templateParameterCompartment": {
+								"$ref": "ENojwW0E1nKPnOhzyOuN"
+							}
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "BWdZBc2aK/GQQ96W2ynH",
+							"_parent": {
+								"$ref": "h3/RlNTlOQ3zcTf7NYZ1"
+							},
+							"model": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"subViews": [
+								{
+									"_type": "UMLReceptionCompartmentView",
+									"_id": "AAAAAAGhaSjCmq5cWU4=",
+									"_parent": {
+										"$ref": "BWdZBc2aK/GQQ96W2ynH"
+									},
+									"model": {
+										"$ref": "hPA6JX2VPi10X8/b+bWp"
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 228,
+									"top": -321,
+									"width": 10,
+									"height": 10
+								},
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "k1Q4Gc+4mmKpdfAaCTOG",
+									"_parent": {
+										"$ref": "BWdZBc2aK/GQQ96W2ynH"
+									},
+									"model": {
+										"$ref": "hPA6JX2VPi10X8/b+bWp"
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "lcJ9Bfj1fIlPQLDH8hJJ",
+											"_parent": {
+												"$ref": "k1Q4Gc+4mmKpdfAaCTOG"
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"left": 1178,
+											"top": -254,
+											"width": 538,
+											"height": 13,
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "LabelView",
+											"_id": "tFJifuF87OeD72FzW0NS",
+											"_parent": {
+												"$ref": "k1Q4Gc+4mmKpdfAaCTOG"
+											},
+											"font": "Arial;13;1",
+											"left": 949,
+											"top": 71,
+											"width": 767,
+											"height": 13,
+											"text": "StockUbicacion"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "u1nyA3Pf0xvOrtq1l1VZ",
+											"_parent": {
+												"$ref": "k1Q4Gc+4mmKpdfAaCTOG"
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"left": 1178,
+											"top": -254,
+											"width": 538,
+											"height": 13,
+											"text": "(from Modelo inicial - Unidad I)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "LabelView",
+											"_id": "5uT3gg9vNGVVl86fqpfY",
+											"_parent": {
+												"$ref": "k1Q4Gc+4mmKpdfAaCTOG"
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"left": 1178,
+											"top": -254,
+											"width": 538,
+											"height": 13,
+											"horizontalAlignment": 0
+										}
+									],
+									"font": "Arial;13;0",
+									"left": 944,
+									"top": 64,
+									"width": 777,
+									"height": 25,
+									"stereotypeLabel": {
+										"$ref": "lcJ9Bfj1fIlPQLDH8hJJ"
+									},
+									"nameLabel": {
+										"$ref": "tFJifuF87OeD72FzW0NS"
+									},
+									"namespaceLabel": {
+										"$ref": "u1nyA3Pf0xvOrtq1l1VZ"
+									},
+									"propertyLabel": {
+										"$ref": "5uT3gg9vNGVVl86fqpfY"
+									}
+								},
+								{
+									"_type": "UMLAttributeCompartmentView",
+									"_id": "j2H82/uCMJDG6Vp4HyZD",
+									"_parent": {
+										"$ref": "BWdZBc2aK/GQQ96W2ynH"
+									},
+									"model": {
+										"$ref": "hPA6JX2VPi10X8/b+bWp"
+									},
+									"subViews": [
+										{
+											"_type": "UMLAttributeView",
+											"_id": "4K/vC/FYk1Ri9xTjWjfz",
+											"_parent": {
+												"$ref": "j2H82/uCMJDG6Vp4HyZD"
+											},
+											"model": {
+												"$ref": "isx4pHzn4UWfKpYcEgex"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 94,
+											"width": 767,
+											"height": 13,
+											"underline": true,
+											"text": "+STOCK_MINIMO_PREDETERMINADO: int = 1 {readOnly}",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "vmsPfsbMatefqa2OYvrD",
+											"_parent": {
+												"$ref": "j2H82/uCMJDG6Vp4HyZD"
+											},
+											"model": {
+												"$ref": "4p2L3HzUfz+0RBqjI61/"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 109,
+											"width": 767,
+											"height": 13,
+											"text": "-producto: ProductoMuebleria {readOnly}",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "AMA+Rd18qGWYf9YFJ73f",
+											"_parent": {
+												"$ref": "j2H82/uCMJDG6Vp4HyZD"
+											},
+											"model": {
+												"$ref": "mdOQJM3r8eE5/qxyH4lA"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 124,
+											"width": 767,
+											"height": 13,
+											"text": "-ubicacion: Ubicacion {readOnly}",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "1/ztlOWGQrCx4dXeGFm0",
+											"_parent": {
+												"$ref": "j2H82/uCMJDG6Vp4HyZD"
+											},
+											"model": {
+												"$ref": "aayi2i5zrjehoa4VB8Ej"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 139,
+											"width": 767,
+											"height": 13,
+											"text": "-cantidadDisponible: int",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "kECioY0ol3zS8lPH87kc",
+											"_parent": {
+												"$ref": "j2H82/uCMJDG6Vp4HyZD"
+											},
+											"model": {
+												"$ref": "PUSW/EHXRUVY+C6R0E6N"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 154,
+											"width": 767,
+											"height": 13,
+											"text": "-stockMinimo: int",
+											"horizontalAlignment": 0
+										}
+									],
+									"font": "Arial;13;0",
+									"left": 944,
+									"top": 89,
+									"width": 777,
+									"height": 83
+								},
+								{
+									"_type": "UMLOperationCompartmentView",
+									"_id": "jqEOQDvbrNl+pJh2vylw",
+									"_parent": {
+										"$ref": "BWdZBc2aK/GQQ96W2ynH"
+									},
+									"model": {
+										"$ref": "hPA6JX2VPi10X8/b+bWp"
+									},
+									"subViews": [
+										{
+											"_type": "UMLOperationView",
+											"_id": "T6wVxzvwTeToIFlNfKHC",
+											"_parent": {
+												"$ref": "jqEOQDvbrNl+pJh2vylw"
+											},
+											"model": {
+												"$ref": "J6sFDugB0PkDmwsZ103l"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 177,
+											"width": 767,
+											"height": 13,
+											"text": "+StockUbicacion(producto: ProductoMuebleria, ubicacion: Ubicacion)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "Zz9awzSXe42uwo5ZAO2/",
+											"_parent": {
+												"$ref": "jqEOQDvbrNl+pJh2vylw"
+											},
+											"model": {
+												"$ref": "bHJGdtwY+uZoom572gSn"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 192,
+											"width": 767,
+											"height": 13,
+											"text": "+StockUbicacion(producto: ProductoMuebleria, ubicacion: Ubicacion, cantidadInicial: int, stockMinimo: int)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "Mz9wWDC3sklPvYhHEvUv",
+											"_parent": {
+												"$ref": "jqEOQDvbrNl+pJh2vylw"
+											},
+											"model": {
+												"$ref": "aDVpCoGsbytX1QENY57n"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 207,
+											"width": 767,
+											"height": 13,
+											"text": "+getProducto(): ProductoMuebleria",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "HTE/3qCnZtJmtxelOW5K",
+											"_parent": {
+												"$ref": "jqEOQDvbrNl+pJh2vylw"
+											},
+											"model": {
+												"$ref": "nBW6yk4/gKBblDhSa3/K"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 222,
+											"width": 767,
+											"height": 13,
+											"text": "+getUbicacion(): Ubicacion",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "xenSag0bUS2qbamMepeV",
+											"_parent": {
+												"$ref": "jqEOQDvbrNl+pJh2vylw"
+											},
+											"model": {
+												"$ref": "zVDAijU67dmj9v0+K9lN"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 237,
+											"width": 767,
+											"height": 13,
+											"text": "+getCantidadDisponible(): int",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "YGBPJieAPqAtci5nXMtT",
+											"_parent": {
+												"$ref": "jqEOQDvbrNl+pJh2vylw"
+											},
+											"model": {
+												"$ref": "Hkj23WxcJAoL72aV1Q8X"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 252,
+											"width": 767,
+											"height": 13,
+											"text": "+getStockMinimo(): int",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "O7JXFy982aGmuACe3j1Q",
+											"_parent": {
+												"$ref": "jqEOQDvbrNl+pJh2vylw"
+											},
+											"model": {
+												"$ref": "n2PXSLrVTvXGA7D5GBiF"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 267,
+											"width": 767,
+											"height": 13,
+											"text": "+setStockMinimo(minimo: int)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "3cK/PAGvDa7ZPjRcJIQP",
+											"_parent": {
+												"$ref": "jqEOQDvbrNl+pJh2vylw"
+											},
+											"model": {
+												"$ref": "r8j62j8lvJGQe5+JVbRl"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 282,
+											"width": 767,
+											"height": 13,
+											"text": "+ingresar(cantidad: int): boolean",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "0HSnDWK91LVlQ3pO/Zmj",
+											"_parent": {
+												"$ref": "jqEOQDvbrNl+pJh2vylw"
+											},
+											"model": {
+												"$ref": "drzY283xnoc2NqUOU5jL"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 297,
+											"width": 767,
+											"height": 13,
+											"text": "+retirar(cantidad: int): boolean",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "I7L3EgN0mQRh6/ELD46k",
+											"_parent": {
+												"$ref": "jqEOQDvbrNl+pJh2vylw"
+											},
+											"model": {
+												"$ref": "pUOzcedOi3Mr3k8G5ae9"
+											},
+											"font": "Arial;13;0",
+											"left": 949,
+											"top": 312,
+											"width": 767,
+											"height": 13,
+											"text": "+estaEnAlerta(): boolean",
+											"horizontalAlignment": 0
+										}
+									],
+									"font": "Arial;13;0",
+									"left": 944,
+									"top": 172,
+									"width": 777,
+									"height": 158
+								},
+								{
+									"_type": "UMLTemplateParameterCompartmentView",
+									"_id": "twq3KGVo4SjUKQGylMMX",
+									"_parent": {
+										"$ref": "BWdZBc2aK/GQQ96W2ynH"
+									},
+									"model": {
+										"$ref": "hPA6JX2VPi10X8/b+bWp"
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 944,
+									"top": 64,
+									"width": 10,
+									"height": 10
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 944,
+							"top": 64,
+							"width": 776,
+							"height": 368,
+							"nameCompartment": {
+								"$ref": "k1Q4Gc+4mmKpdfAaCTOG"
+							},
+							"attributeCompartment": {
+								"$ref": "j2H82/uCMJDG6Vp4HyZD"
+							},
+							"operationCompartment": {
+								"$ref": "jqEOQDvbrNl+pJh2vylw"
+							},
+							"receptionCompartment": {
+								"$ref": "AAAAAAGhaSjCmq5cWU4="
+							},
+							"templateParameterCompartment": {
+								"$ref": "twq3KGVo4SjUKQGylMMX"
+							}
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "kjWJRjIvfbMW6OCup6LO",
+							"_parent": {
+								"$ref": "h3/RlNTlOQ3zcTf7NYZ1"
+							},
+							"model": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"subViews": [
+								{
+									"_type": "UMLReceptionCompartmentView",
+									"_id": "AAAAAAGhaSjCnK6BPcY=",
+									"_parent": {
+										"$ref": "kjWJRjIvfbMW6OCup6LO"
+									},
+									"model": {
+										"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 4,
+									"top": -210,
+									"width": 10,
+									"height": 10
+								},
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "wJ31PNH0fhXuzxSmkYt2",
+									"_parent": {
+										"$ref": "kjWJRjIvfbMW6OCup6LO"
+									},
+									"model": {
+										"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "bMoqJBcmBB7zLNjpedVF",
+											"_parent": {
+												"$ref": "wJ31PNH0fhXuzxSmkYt2"
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"left": 66,
+											"top": 257,
+											"width": 583,
+											"height": 13,
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "LabelView",
+											"_id": "NNwD1QNq7v6PT+swtHj+",
+											"_parent": {
+												"$ref": "wJ31PNH0fhXuzxSmkYt2"
+											},
+											"font": "Arial;13;1",
+											"left": 61,
+											"top": 471,
+											"width": 831,
+											"height": 13,
+											"text": "Inventario"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "h0mi680elgAIJMthRAHp",
+											"_parent": {
+												"$ref": "wJ31PNH0fhXuzxSmkYt2"
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"left": 66,
+											"top": 257,
+											"width": 583,
+											"height": 13,
+											"text": "(from Modelo inicial - Unidad I)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "LabelView",
+											"_id": "T1r1dkA3RrdUgg5mBQXC",
+											"_parent": {
+												"$ref": "wJ31PNH0fhXuzxSmkYt2"
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"left": 66,
+											"top": 257,
+											"width": 583,
+											"height": 13,
+											"horizontalAlignment": 0
+										}
+									],
+									"font": "Arial;13;0",
+									"left": 56,
+									"top": 464,
+									"width": 841,
+									"height": 25,
+									"stereotypeLabel": {
+										"$ref": "bMoqJBcmBB7zLNjpedVF"
+									},
+									"nameLabel": {
+										"$ref": "NNwD1QNq7v6PT+swtHj+"
+									},
+									"namespaceLabel": {
+										"$ref": "h0mi680elgAIJMthRAHp"
+									},
+									"propertyLabel": {
+										"$ref": "T1r1dkA3RrdUgg5mBQXC"
+									}
+								},
+								{
+									"_type": "UMLAttributeCompartmentView",
+									"_id": "cMNqknHljMWQqrLyO9vn",
+									"_parent": {
+										"$ref": "kjWJRjIvfbMW6OCup6LO"
+									},
+									"model": {
+										"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+									},
+									"subViews": [
+										{
+											"_type": "UMLAttributeView",
+											"_id": "KRFr6irznVtKy9CavVSa",
+											"_parent": {
+												"$ref": "cMNqknHljMWQqrLyO9vn"
+											},
+											"model": {
+												"$ref": "SHKRY6OfcDVHJXwtkgQe"
+											},
+											"font": "Arial;13;0",
+											"left": 61,
+											"top": 494,
+											"width": 831,
+											"height": 13,
+											"text": "-productos: List<ProductoMuebleria> {readOnly}",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "ig0qsYKSkBjENdAh8KD6",
+											"_parent": {
+												"$ref": "cMNqknHljMWQqrLyO9vn"
+											},
+											"model": {
+												"$ref": "6vwJ0+IbD60RjJMRUF2z"
+											},
+											"font": "Arial;13;0",
+											"left": 61,
+											"top": 509,
+											"width": 831,
+											"height": 13,
+											"text": "-ubicaciones: List<Ubicacion> {readOnly}",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "ilRZiNU6gznCCZLI8KSk",
+											"_parent": {
+												"$ref": "cMNqknHljMWQqrLyO9vn"
+											},
+											"model": {
+												"$ref": "FWcIq5b6AB8+kZIEyUIf"
+											},
+											"font": "Arial;13;0",
+											"left": 61,
+											"top": 524,
+											"width": 831,
+											"height": 13,
+											"text": "-existencias: List<StockUbicacion> {readOnly}",
+											"horizontalAlignment": 0
+										}
+									],
+									"font": "Arial;13;0",
+									"left": 56,
+									"top": 489,
+									"width": 841,
+									"height": 53
+								},
+								{
+									"_type": "UMLOperationCompartmentView",
+									"_id": "gPS49PSxahxA+gVVB23S",
+									"_parent": {
+										"$ref": "kjWJRjIvfbMW6OCup6LO"
+									},
+									"model": {
+										"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+									},
+									"subViews": [
+										{
+											"_type": "UMLOperationView",
+											"_id": "0/RveSo4otHLzVvZgHrR",
+											"_parent": {
+												"$ref": "gPS49PSxahxA+gVVB23S"
+											},
+											"model": {
+												"$ref": "2+1sO+n0ZwgfI4s+Hq6f"
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"left": 61,
+											"top": 547,
+											"width": 831,
+											"height": 13,
+											"text": "+Inventario()",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "82OStJQZsvME4xlK24WR",
+											"_parent": {
+												"$ref": "gPS49PSxahxA+gVVB23S"
+											},
+											"model": {
+												"$ref": "OQD+m9OK/WGClaYaEizD"
+											},
+											"font": "Arial;13;0",
+											"left": 61,
+											"top": 549,
+											"width": 831,
+											"height": 13,
+											"text": "+registrarUbicacion(ubicacion: Ubicacion): boolean",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "SYWg4ByGpHdwvZo4h/hE",
+											"_parent": {
+												"$ref": "gPS49PSxahxA+gVVB23S"
+											},
+											"model": {
+												"$ref": "k6dXuyG2mjhgrVS0HsHf"
+											},
+											"font": "Arial;13;0",
+											"left": 61,
+											"top": 564,
+											"width": 831,
+											"height": 13,
+											"text": "+registrarProducto(producto: ProductoMuebleria): boolean",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "jaR+K4QUsXMRZAshvFob",
+											"_parent": {
+												"$ref": "gPS49PSxahxA+gVVB23S"
+											},
+											"model": {
+												"$ref": "OrUsGkXUnsjM8XsmFctR"
+											},
+											"font": "Arial;13;0",
+											"left": 61,
+											"top": 579,
+											"width": 831,
+											"height": 13,
+											"text": "+buscarProducto(codigo: String): ProductoMuebleria",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "O2xXTBQ33Q+vP0wXE0Ct",
+											"_parent": {
+												"$ref": "gPS49PSxahxA+gVVB23S"
+											},
+											"model": {
+												"$ref": "IvRmEZlD1arHovqUem8x"
+											},
+											"font": "Arial;13;0",
+											"left": 61,
+											"top": 594,
+											"width": 831,
+											"height": 13,
+											"text": "+buscarUbicacion(codigo: String): Ubicacion",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "yEgWCxfxqUEjHaujlem3",
+											"_parent": {
+												"$ref": "gPS49PSxahxA+gVVB23S"
+											},
+											"model": {
+												"$ref": "PAxWqCswEeUFbFdawNeJ"
+											},
+											"font": "Arial;13;0",
+											"left": 61,
+											"top": 609,
+											"width": 831,
+											"height": 13,
+											"text": "+buscarStock(codigoProducto: String, codigoUbicacion: String): StockUbicacion",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "bNbHEDee9szEoN3i83T+",
+											"_parent": {
+												"$ref": "gPS49PSxahxA+gVVB23S"
+											},
+											"model": {
+												"$ref": "Qy63JdqrxopgRXa/KJ7a"
+											},
+											"font": "Arial;13;0",
+											"left": 61,
+											"top": 624,
+											"width": 831,
+											"height": 13,
+											"text": "+ingresar(producto: String, ubicacion: String, cantidad: int): boolean",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "MrSI1jlh8antLVnMseWQ",
+											"_parent": {
+												"$ref": "gPS49PSxahxA+gVVB23S"
+											},
+											"model": {
+												"$ref": "rW+sXLCc0Engo1Xbc8a5"
+											},
+											"font": "Arial;13;0",
+											"left": 61,
+											"top": 639,
+											"width": 831,
+											"height": 13,
+											"text": "+retirar(producto: String, ubicacion: String, cantidad: int): boolean",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "bk9orzJZbeI53K4hWwTz",
+											"_parent": {
+												"$ref": "gPS49PSxahxA+gVVB23S"
+											},
+											"model": {
+												"$ref": "FdxQ5RLkEMgNF2asGdPC"
+											},
+											"font": "Arial;13;0",
+											"left": 61,
+											"top": 654,
+											"width": 831,
+											"height": 13,
+											"text": "+totalDisponible(codigoProducto: String): int",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "OpzXlurqG/AKEKXcfh7L",
+											"_parent": {
+												"$ref": "gPS49PSxahxA+gVVB23S"
+											},
+											"model": {
+												"$ref": "mc4sjo1Ew4ciNosciLJj"
+											},
+											"font": "Arial;13;0",
+											"left": 61,
+											"top": 669,
+											"width": 831,
+											"height": 13,
+											"text": "+listarProductos(): List<ProductoMuebleria>",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "qLuDaNmxgx9JDsVjxMf+",
+											"_parent": {
+												"$ref": "gPS49PSxahxA+gVVB23S"
+											},
+											"model": {
+												"$ref": "0cMWZ/T06nvza7o1zrGl"
+											},
+											"font": "Arial;13;0",
+											"left": 61,
+											"top": 684,
+											"width": 831,
+											"height": 13,
+											"text": "+listarUbicaciones(): List<Ubicacion>",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "mWPGpkAMUYzyqduhadlU",
+											"_parent": {
+												"$ref": "gPS49PSxahxA+gVVB23S"
+											},
+											"model": {
+												"$ref": "lCUa7tIMPmWV4khnB9wR"
+											},
+											"font": "Arial;13;0",
+											"left": 61,
+											"top": 699,
+											"width": 831,
+											"height": 13,
+											"text": "+listarExistencias(): List<StockUbicacion>",
+											"horizontalAlignment": 0
+										}
+									],
+									"font": "Arial;13;0",
+									"left": 56,
+									"top": 542,
+									"width": 841,
+									"height": 175
+								},
+								{
+									"_type": "UMLTemplateParameterCompartmentView",
+									"_id": "gxVqEQ60gD1oksagixFt",
+									"_parent": {
+										"$ref": "kjWJRjIvfbMW6OCup6LO"
+									},
+									"model": {
+										"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 56,
+									"top": 464,
+									"width": 10,
+									"height": 10
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 56,
+							"top": 464,
+							"width": 840,
+							"height": 280,
+							"nameCompartment": {
+								"$ref": "wJ31PNH0fhXuzxSmkYt2"
+							},
+							"attributeCompartment": {
+								"$ref": "cMNqknHljMWQqrLyO9vn"
+							},
+							"operationCompartment": {
+								"$ref": "gPS49PSxahxA+gVVB23S"
+							},
+							"receptionCompartment": {
+								"$ref": "AAAAAAGhaSjCnK6BPcY="
+							},
+							"templateParameterCompartment": {
+								"$ref": "gxVqEQ60gD1oksagixFt"
+							}
+						}
+					]
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "Yt4FjK9xiGd4Z1U62YWO",
+					"_parent": {
+						"$ref": "h2ULrynxk9OhRSA1PYez"
+					},
+					"name": "ProductoMuebleria",
+					"attributes": [
+						{
+							"_type": "UMLAttribute",
+							"_id": "ptZ03AQZyjYflsC8TqIH",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "codigo",
+							"visibility": "private",
+							"isLeaf": true,
+							"type": "String",
+							"isReadOnly": true
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "XE54+o9qdHJ+7zXNna/j",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "nombre",
+							"visibility": "private",
+							"type": "String"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "of8nPx7uD9dlsT7KDl41",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "categoria",
+							"visibility": "private",
+							"type": "String"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "zc1R2QXSJ1YJwQpaKTpQ",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "color",
+							"visibility": "private",
+							"type": "String"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "5SmCSphzXfmbxIObqzEH",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "material",
+							"visibility": "private",
+							"type": "String"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "vpSdtAO+YyDcJNOSd5XD",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "precioCompra",
+							"visibility": "private",
+							"type": "double"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "fGjmf1LXM1iC02nx/639",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "precioVenta",
+							"visibility": "private",
+							"type": "double"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "5wEnToCr4JTujd4cNzwC",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "totalInstancias",
+							"visibility": "private",
+							"isStatic": true,
+							"type": "int"
+						}
+					],
+					"operations": [
+						{
+							"_type": "UMLOperation",
+							"_id": "HQ+r+7wnlMRNN/J7EwXc",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "ProductoMuebleria",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "SsF+19FcYpFwi7ojvdkC",
+									"_parent": {
+										"$ref": "HQ+r+7wnlMRNN/J7EwXc"
+									},
+									"name": "codigo",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "3VKtSDLh2fCnYH17V+LS",
+									"_parent": {
+										"$ref": "HQ+r+7wnlMRNN/J7EwXc"
+									},
+									"name": "nombre",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "5K8Bog4HWU9xDZ6IAeb7",
+									"_parent": {
+										"$ref": "HQ+r+7wnlMRNN/J7EwXc"
+									},
+									"name": "categoria",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "HhHmbV+27ST9oiZI5jz1",
+									"_parent": {
+										"$ref": "HQ+r+7wnlMRNN/J7EwXc"
+									},
+									"name": "color",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "mrfA3tOV8u4DtsDb5AF3",
+									"_parent": {
+										"$ref": "HQ+r+7wnlMRNN/J7EwXc"
+									},
+									"name": "material",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "deL6PLaK1OEYJGcXuyC+",
+									"_parent": {
+										"$ref": "HQ+r+7wnlMRNN/J7EwXc"
+									},
+									"name": "precioCompra",
+									"type": "double"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "6W7DfA5dc3Hx/0aGZwu2",
+									"_parent": {
+										"$ref": "HQ+r+7wnlMRNN/J7EwXc"
+									},
+									"name": "precioVenta",
+									"type": "double"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "vP26HH3+/TcW1O4APRrK",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "ProductoMuebleria",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "p0nYxJfniz0Ua6CUu9oo",
+									"_parent": {
+										"$ref": "vP26HH3+/TcW1O4APRrK"
+									},
+									"name": "codigo",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "YWMn7bpdvP4HEFNHpw3t",
+									"_parent": {
+										"$ref": "vP26HH3+/TcW1O4APRrK"
+									},
+									"name": "nombre",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "trhsgovbJYq9Ot3prSGY",
+									"_parent": {
+										"$ref": "vP26HH3+/TcW1O4APRrK"
+									},
+									"name": "categoria",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "dRFn3v7S59qboePySeo1",
+									"_parent": {
+										"$ref": "vP26HH3+/TcW1O4APRrK"
+									},
+									"name": "color",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "VmkZTOZpFBrWsy3vXIyO",
+									"_parent": {
+										"$ref": "vP26HH3+/TcW1O4APRrK"
+									},
+									"name": "precioCompra",
+									"type": "double"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "M9XQMGqMcKOvgHFniIdl",
+									"_parent": {
+										"$ref": "vP26HH3+/TcW1O4APRrK"
+									},
+									"name": "precioVenta",
+									"type": "double"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "zehpo4vPdzsuA8rFaXH5",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "getCodigo",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "H0527ReNwkIWtdkUGNIn",
+									"_parent": {
+										"$ref": "zehpo4vPdzsuA8rFaXH5"
+									},
+									"type": "String",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "5jP+8xuoRwE18BZild2B",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "getNombre",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "nNbsk1dBeFOJaHwjrWCP",
+									"_parent": {
+										"$ref": "5jP+8xuoRwE18BZild2B"
+									},
+									"type": "String",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "TkkOkT90u/D1FeUrQ14L",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "getCategoria",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "2ko/gPumEi/a3CFsc2in",
+									"_parent": {
+										"$ref": "TkkOkT90u/D1FeUrQ14L"
+									},
+									"type": "String",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "mbW++zjaUrzSLXDeqXVi",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "getColor",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "sj7q39ZfM+rR2GVAao7s",
+									"_parent": {
+										"$ref": "mbW++zjaUrzSLXDeqXVi"
+									},
+									"type": "String",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "PugpIpSCdNVS+8aty86K",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "getMaterial",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "BtCU9ZN0LuLCUkmJ2zyk",
+									"_parent": {
+										"$ref": "PugpIpSCdNVS+8aty86K"
+									},
+									"type": "String",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "V3uqf/2Y5guP2vJxFTnq",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "getPrecioCompra",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "vMc6pwywhuZqq+LI1bBX",
+									"_parent": {
+										"$ref": "V3uqf/2Y5guP2vJxFTnq"
+									},
+									"type": "double",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "YfSNMTXalTyQIjttgIVq",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "getPrecioVenta",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "DrtHfvL9LyBjsPJjQR6I",
+									"_parent": {
+										"$ref": "YfSNMTXalTyQIjttgIVq"
+									},
+									"type": "double",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "zxfMErGWmHXGXGybNDbC",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "getTotalInstancias",
+							"isStatic": true,
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "ZX3TcWZL+rVKeGSR4Ivd",
+									"_parent": {
+										"$ref": "zxfMErGWmHXGXGybNDbC"
+									},
+									"type": "int",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "qBXQ3ffUwD+vSdS/Nktc",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "setPrecioVenta",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "kb0+h5bfDzeW8ekIpQRe",
+									"_parent": {
+										"$ref": "qBXQ3ffUwD+vSdS/Nktc"
+									},
+									"name": "nuevoPrecio",
+									"type": "double"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "JeEbtRlj8NUoS3B4m8N1",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "ficha",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "jT1JcFiZu7AXu7dOx0m6",
+									"_parent": {
+										"$ref": "JeEbtRlj8NUoS3B4m8N1"
+									},
+									"type": "String",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "HF3RIZ1FJ4TPtkkSIXzp",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "obligatorio",
+							"visibility": "private",
+							"isStatic": true,
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "lhG9IuDxRQTWSvO8J+zV",
+									"_parent": {
+										"$ref": "HF3RIZ1FJ4TPtkkSIXzp"
+									},
+									"name": "valor",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "KvqR9VXckKwYLi7bBdqU",
+									"_parent": {
+										"$ref": "HF3RIZ1FJ4TPtkkSIXzp"
+									},
+									"name": "campo",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "06Qd2qWVFN31nHwjf/TG",
+									"_parent": {
+										"$ref": "HF3RIZ1FJ4TPtkkSIXzp"
+									},
+									"type": "String",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "VecrRDbWIX88n0HoZhGZ",
+							"_parent": {
+								"$ref": "Yt4FjK9xiGd4Z1U62YWO"
+							},
+							"name": "validarPrecio",
+							"visibility": "private",
+							"isStatic": true,
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "zJUGn6GHsqAp5IjxLSvS",
+									"_parent": {
+										"$ref": "VecrRDbWIX88n0HoZhGZ"
+									},
+									"name": "valor",
+									"type": "double"
+								}
+							]
+						}
+					]
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "SKgyLaqJn4x5QExeAGxD",
+					"_parent": {
+						"$ref": "h2ULrynxk9OhRSA1PYez"
+					},
+					"name": "Ubicacion",
+					"attributes": [
+						{
+							"_type": "UMLAttribute",
+							"_id": "Bv8Hw3Wtzc/UNtXrk+H2",
+							"_parent": {
+								"$ref": "SKgyLaqJn4x5QExeAGxD"
+							},
+							"name": "codigo",
+							"visibility": "private",
+							"isLeaf": true,
+							"type": "String",
+							"isReadOnly": true
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "f3aDtkOSi0yqhJhu56E0",
+							"_parent": {
+								"$ref": "SKgyLaqJn4x5QExeAGxD"
+							},
+							"name": "nombre",
+							"visibility": "private",
+							"type": "String"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "SKflBKFS4owffKqutPRN",
+							"_parent": {
+								"$ref": "SKgyLaqJn4x5QExeAGxD"
+							},
+							"name": "tipo",
+							"visibility": "private",
+							"type": "String"
+						}
+					],
+					"operations": [
+						{
+							"_type": "UMLOperation",
+							"_id": "Pt4RVdFVfhWLchk0NY92",
+							"_parent": {
+								"$ref": "SKgyLaqJn4x5QExeAGxD"
+							},
+							"name": "Ubicacion",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "x8+1/lfy8t2BcYL1I0Dq",
+									"_parent": {
+										"$ref": "Pt4RVdFVfhWLchk0NY92"
+									},
+									"name": "codigo",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "h+TVkipQVmTJb4SfNHAi",
+									"_parent": {
+										"$ref": "Pt4RVdFVfhWLchk0NY92"
+									},
+									"name": "nombre",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "1D1KuAYdsfQqsB8efZ9e",
+									"_parent": {
+										"$ref": "Pt4RVdFVfhWLchk0NY92"
+									},
+									"name": "tipo",
+									"type": "String"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "otK4ST7TgqVQXt9Xo94P",
+							"_parent": {
+								"$ref": "SKgyLaqJn4x5QExeAGxD"
+							},
+							"name": "getCodigo",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "xM9m4yOrxF1wKuxYYDuD",
+									"_parent": {
+										"$ref": "otK4ST7TgqVQXt9Xo94P"
+									},
+									"type": "String",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "dFNn0hOS395TGRCdRK8P",
+							"_parent": {
+								"$ref": "SKgyLaqJn4x5QExeAGxD"
+							},
+							"name": "getNombre",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "XFU9oUn9Gv4MY1LkCQb2",
+									"_parent": {
+										"$ref": "dFNn0hOS395TGRCdRK8P"
+									},
+									"type": "String",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "BKzL4G4EjOdHF21mgVnb",
+							"_parent": {
+								"$ref": "SKgyLaqJn4x5QExeAGxD"
+							},
+							"name": "getTipo",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "DqVj0LO0VG6QVfP3MV2w",
+									"_parent": {
+										"$ref": "BKzL4G4EjOdHF21mgVnb"
+									},
+									"type": "String",
+									"direction": "return"
+								}
+							]
+						}
+					]
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "hPA6JX2VPi10X8/b+bWp",
+					"_parent": {
+						"$ref": "h2ULrynxk9OhRSA1PYez"
+					},
+					"name": "StockUbicacion",
+					"attributes": [
+						{
+							"_type": "UMLAttribute",
+							"_id": "isx4pHzn4UWfKpYcEgex",
+							"_parent": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"name": "STOCK_MINIMO_PREDETERMINADO",
+							"isStatic": true,
+							"isLeaf": true,
+							"type": "int",
+							"isReadOnly": true,
+							"defaultValue": "1"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "4p2L3HzUfz+0RBqjI61/",
+							"_parent": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"name": "producto",
+							"visibility": "private",
+							"isLeaf": true,
+							"type": "ProductoMuebleria",
+							"isReadOnly": true
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "mdOQJM3r8eE5/qxyH4lA",
+							"_parent": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"name": "ubicacion",
+							"visibility": "private",
+							"isLeaf": true,
+							"type": "Ubicacion",
+							"isReadOnly": true
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "aayi2i5zrjehoa4VB8Ej",
+							"_parent": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"name": "cantidadDisponible",
+							"visibility": "private",
+							"type": "int"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "PUSW/EHXRUVY+C6R0E6N",
+							"_parent": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"name": "stockMinimo",
+							"visibility": "private",
+							"type": "int"
+						}
+					],
+					"operations": [
+						{
+							"_type": "UMLOperation",
+							"_id": "J6sFDugB0PkDmwsZ103l",
+							"_parent": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"name": "StockUbicacion",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "6CBGna77FgjjA92kcuz+",
+									"_parent": {
+										"$ref": "J6sFDugB0PkDmwsZ103l"
+									},
+									"name": "producto",
+									"type": "ProductoMuebleria"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "FcuZmmP3sPxtxL/d/fFp",
+									"_parent": {
+										"$ref": "J6sFDugB0PkDmwsZ103l"
+									},
+									"name": "ubicacion",
+									"type": "Ubicacion"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "bHJGdtwY+uZoom572gSn",
+							"_parent": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"name": "StockUbicacion",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "pOrFGGMK9mhx/E4Azz7a",
+									"_parent": {
+										"$ref": "bHJGdtwY+uZoom572gSn"
+									},
+									"name": "producto",
+									"type": "ProductoMuebleria"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "Qe1HEFdy3yN0WXzqMTiF",
+									"_parent": {
+										"$ref": "bHJGdtwY+uZoom572gSn"
+									},
+									"name": "ubicacion",
+									"type": "Ubicacion"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "0aHTQuP3rcDHuQFVgJPh",
+									"_parent": {
+										"$ref": "bHJGdtwY+uZoom572gSn"
+									},
+									"name": "cantidadInicial",
+									"type": "int"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "dQMQhN2DPr3jnuxfljNY",
+									"_parent": {
+										"$ref": "bHJGdtwY+uZoom572gSn"
+									},
+									"name": "stockMinimo",
+									"type": "int"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "aDVpCoGsbytX1QENY57n",
+							"_parent": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"name": "getProducto",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "ihg2grWJLRLAf+MOpgjv",
+									"_parent": {
+										"$ref": "aDVpCoGsbytX1QENY57n"
+									},
+									"type": "ProductoMuebleria",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "nBW6yk4/gKBblDhSa3/K",
+							"_parent": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"name": "getUbicacion",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "05GtDhj789tJDi1EpOe6",
+									"_parent": {
+										"$ref": "nBW6yk4/gKBblDhSa3/K"
+									},
+									"type": "Ubicacion",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "zVDAijU67dmj9v0+K9lN",
+							"_parent": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"name": "getCantidadDisponible",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "9xzkLqa4Grh7+Rh99Pmi",
+									"_parent": {
+										"$ref": "zVDAijU67dmj9v0+K9lN"
+									},
+									"type": "int",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "Hkj23WxcJAoL72aV1Q8X",
+							"_parent": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"name": "getStockMinimo",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "MdNwhasydC/SJTF9ijJB",
+									"_parent": {
+										"$ref": "Hkj23WxcJAoL72aV1Q8X"
+									},
+									"type": "int",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "n2PXSLrVTvXGA7D5GBiF",
+							"_parent": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"name": "setStockMinimo",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "0D/dTDMlSRqLKl7Z9JEE",
+									"_parent": {
+										"$ref": "n2PXSLrVTvXGA7D5GBiF"
+									},
+									"name": "minimo",
+									"type": "int"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "r8j62j8lvJGQe5+JVbRl",
+							"_parent": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"name": "ingresar",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "YTZuf/kNkej28VQplskr",
+									"_parent": {
+										"$ref": "r8j62j8lvJGQe5+JVbRl"
+									},
+									"name": "cantidad",
+									"type": "int"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "tb+Hy3vTxP9ivG3dwrTh",
+									"_parent": {
+										"$ref": "r8j62j8lvJGQe5+JVbRl"
+									},
+									"type": "boolean",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "drzY283xnoc2NqUOU5jL",
+							"_parent": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"name": "retirar",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "6TEEm6J4TF/hzOcSJEWL",
+									"_parent": {
+										"$ref": "drzY283xnoc2NqUOU5jL"
+									},
+									"name": "cantidad",
+									"type": "int"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "O5/BjsQ0z7HBGjV6iQhZ",
+									"_parent": {
+										"$ref": "drzY283xnoc2NqUOU5jL"
+									},
+									"type": "boolean",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "pUOzcedOi3Mr3k8G5ae9",
+							"_parent": {
+								"$ref": "hPA6JX2VPi10X8/b+bWp"
+							},
+							"name": "estaEnAlerta",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "MnoupvfqLA4r4hMHVtFO",
+									"_parent": {
+										"$ref": "pUOzcedOi3Mr3k8G5ae9"
+									},
+									"type": "boolean",
+									"direction": "return"
+								}
+							]
+						}
+					]
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "mQMQS2nXnvjq3gtAxYZ0",
+					"_parent": {
+						"$ref": "h2ULrynxk9OhRSA1PYez"
+					},
+					"name": "Inventario",
+					"attributes": [
+						{
+							"_type": "UMLAttribute",
+							"_id": "SHKRY6OfcDVHJXwtkgQe",
+							"_parent": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"name": "productos",
+							"visibility": "private",
+							"isLeaf": true,
+							"type": "List<ProductoMuebleria>",
+							"isReadOnly": true
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "6vwJ0+IbD60RjJMRUF2z",
+							"_parent": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"name": "ubicaciones",
+							"visibility": "private",
+							"isLeaf": true,
+							"type": "List<Ubicacion>",
+							"isReadOnly": true
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "FWcIq5b6AB8+kZIEyUIf",
+							"_parent": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"name": "existencias",
+							"visibility": "private",
+							"isLeaf": true,
+							"type": "List<StockUbicacion>",
+							"isReadOnly": true
+						}
+					],
+					"operations": [
+						{
+							"_type": "UMLOperation",
+							"_id": "2+1sO+n0ZwgfI4s+Hq6f",
+							"_parent": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"name": "Inventario"
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "OQD+m9OK/WGClaYaEizD",
+							"_parent": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"name": "registrarUbicacion",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "GozcN3hqJ33NOzco1Vjn",
+									"_parent": {
+										"$ref": "OQD+m9OK/WGClaYaEizD"
+									},
+									"name": "ubicacion",
+									"type": "Ubicacion"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "lEFWr92Ota5yS8Xk+Y9s",
+									"_parent": {
+										"$ref": "OQD+m9OK/WGClaYaEizD"
+									},
+									"type": "boolean",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "k6dXuyG2mjhgrVS0HsHf",
+							"_parent": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"name": "registrarProducto",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "H2YJJoRKbgCE9XAjMY+q",
+									"_parent": {
+										"$ref": "k6dXuyG2mjhgrVS0HsHf"
+									},
+									"name": "producto",
+									"type": "ProductoMuebleria"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "UkQUw0SxbS2ABVjwlzwq",
+									"_parent": {
+										"$ref": "k6dXuyG2mjhgrVS0HsHf"
+									},
+									"type": "boolean",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "OrUsGkXUnsjM8XsmFctR",
+							"_parent": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"name": "buscarProducto",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "JfJI6VDDZU3Qy4f5qdOB",
+									"_parent": {
+										"$ref": "OrUsGkXUnsjM8XsmFctR"
+									},
+									"name": "codigo",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "EcSfoHqAGTGPMlDcK1dD",
+									"_parent": {
+										"$ref": "OrUsGkXUnsjM8XsmFctR"
+									},
+									"type": "ProductoMuebleria",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "IvRmEZlD1arHovqUem8x",
+							"_parent": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"name": "buscarUbicacion",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "h1PxsksFhS9/JO2JSD8n",
+									"_parent": {
+										"$ref": "IvRmEZlD1arHovqUem8x"
+									},
+									"name": "codigo",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "mSzQSaNWA6GU5PcoOu11",
+									"_parent": {
+										"$ref": "IvRmEZlD1arHovqUem8x"
+									},
+									"type": "Ubicacion",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "PAxWqCswEeUFbFdawNeJ",
+							"_parent": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"name": "buscarStock",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "5E3bCcCcNgJI3U4mpX27",
+									"_parent": {
+										"$ref": "PAxWqCswEeUFbFdawNeJ"
+									},
+									"name": "codigoProducto",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "dNfOUjpMkisKOSfikG3p",
+									"_parent": {
+										"$ref": "PAxWqCswEeUFbFdawNeJ"
+									},
+									"name": "codigoUbicacion",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "5+IltY+7SeTcDdEsr6XE",
+									"_parent": {
+										"$ref": "PAxWqCswEeUFbFdawNeJ"
+									},
+									"type": "StockUbicacion",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "Qy63JdqrxopgRXa/KJ7a",
+							"_parent": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"name": "ingresar",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "9OjwwEvvKzP7oa5VUo6C",
+									"_parent": {
+										"$ref": "Qy63JdqrxopgRXa/KJ7a"
+									},
+									"name": "producto",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "QRBgDTgC+imF1IZnWFGf",
+									"_parent": {
+										"$ref": "Qy63JdqrxopgRXa/KJ7a"
+									},
+									"name": "ubicacion",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "s/t4EYcHKvsgTFM7rbax",
+									"_parent": {
+										"$ref": "Qy63JdqrxopgRXa/KJ7a"
+									},
+									"name": "cantidad",
+									"type": "int"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "sXPa0WBHFu3/u4JeetdK",
+									"_parent": {
+										"$ref": "Qy63JdqrxopgRXa/KJ7a"
+									},
+									"type": "boolean",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "rW+sXLCc0Engo1Xbc8a5",
+							"_parent": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"name": "retirar",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "woMrmFdtxY6WrXx61dGS",
+									"_parent": {
+										"$ref": "rW+sXLCc0Engo1Xbc8a5"
+									},
+									"name": "producto",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "lav5GzjIdDSB927honIY",
+									"_parent": {
+										"$ref": "rW+sXLCc0Engo1Xbc8a5"
+									},
+									"name": "ubicacion",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "+XLXbDpd1T/v4SwKRAhf",
+									"_parent": {
+										"$ref": "rW+sXLCc0Engo1Xbc8a5"
+									},
+									"name": "cantidad",
+									"type": "int"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "dX1cDIdLHXPgW6Ob6m/D",
+									"_parent": {
+										"$ref": "rW+sXLCc0Engo1Xbc8a5"
+									},
+									"type": "boolean",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "FdxQ5RLkEMgNF2asGdPC",
+							"_parent": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"name": "totalDisponible",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "tLkU8o2abDgHcJVKIR0s",
+									"_parent": {
+										"$ref": "FdxQ5RLkEMgNF2asGdPC"
+									},
+									"name": "codigoProducto",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "zsbT2cs1G7p4cB6YEPWt",
+									"_parent": {
+										"$ref": "FdxQ5RLkEMgNF2asGdPC"
+									},
+									"type": "int",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "mc4sjo1Ew4ciNosciLJj",
+							"_parent": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"name": "listarProductos",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "oehBormZvCNbfNQYLtx6",
+									"_parent": {
+										"$ref": "mc4sjo1Ew4ciNosciLJj"
+									},
+									"type": "List<ProductoMuebleria>",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "0cMWZ/T06nvza7o1zrGl",
+							"_parent": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"name": "listarUbicaciones",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "wYwX8GF4xJgpgC5d/uFY",
+									"_parent": {
+										"$ref": "0cMWZ/T06nvza7o1zrGl"
+									},
+									"type": "List<Ubicacion>",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "lCUa7tIMPmWV4khnB9wR",
+							"_parent": {
+								"$ref": "mQMQS2nXnvjq3gtAxYZ0"
+							},
+							"name": "listarExistencias",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "9D4WCwLRAuCgTjKQc7eP",
+									"_parent": {
+										"$ref": "lCUa7tIMPmWV4khnB9wR"
+									},
+									"type": "List<StockUbicacion>",
+									"direction": "return"
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}
