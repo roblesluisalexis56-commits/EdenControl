@@ -1,0 +1,147 @@
+run:
+CP-01 Ubicacion valida | CUMPLE
+CP-02 Ubicacion duplicada rechazada | CUMPLE
+CP-03 Registro de producto | CUMPLE
+CP-04 Codigo duplicado rechazado | CUMPLE
+CP-05 Precio negativo rechazado | CUMPLE
+CP-06 Codigo vacio rechazado | CUMPLE
+CP-07 Consulta inicial cero | CUMPLE
+CP-08 Ingreso valido | CUMPLE
+CP-09 Total por ubicaciones | CUMPLE
+CP-10 Retiro valido | CUMPLE
+CP-11 Retiro excesivo rechazado | CUMPLE
+CP-12 Ingreso negativo rechazado | CUMPLE
+CP-13 Producto inexistente | CUMPLE
+CP-14 Alerta por minimo | CUMPLE
+CP-15 Minimo negativo rechazado | CUMPLE
+CP-16 Stock constante en retiro fallido | CUMPLE
+CP-17 Creacion de tienda | CUMPLE
+CP-18 Creacion de almacen | CUMPLE
+CP-19 Validacion de horario | CUMPLE
+CP-20 Validacion de zona | CUMPLE
+CP-21 Atributos heredados | CUMPLE
+CP-22 Descripcion de tienda | CUMPLE
+CP-23 Descripcion de almacen | CUMPLE
+CP-24 Movimiento de ingreso | CUMPLE
+CP-25 Movimiento de retiro | CUMPLE
+CP-26 Stock anterior | CUMPLE
+CP-27 Stock posterior | CUMPLE
+CP-28 Rechazos sin historial | CUMPLE
+CP-29 Filtro por producto | CUMPLE
+CP-30 Numeracion consecutiva | CUMPLE
+CP-31 Fecha y hora registrada | CUMPLE
+CP-32 Detalle de ingreso | CUMPLE
+CP-33 Detalle de retiro | CUMPLE
+CP-34 Asociacion producto-stock | CUMPLE
+CP-35 Asociacion ubicacion-stock | CUMPLE
+CP-36 Agregacion de producto externo | CUMPLE
+CP-37 Existencias creadas y administradas internamente | CUMPLE
+CP-38 Nueva ubicacion genera existencias | CUMPLE
+CP-39 Total sin desbordamiento | CUMPLE
+CP-40 Ingreso que desborda rechazado | CUMPLE
+--------------------------------
+REGRESION I-II: 40/40 | FALLA: 0
+FASE 4: ABSTRACCION Y POLIMORFISMO
+CP-41 Ubicacion abstracta | CUMPLE
+CP-42 Movimiento abstracto | CUMPLE
+CP-43 Tipo de ubicacion abstracto | CUMPLE
+CP-44 Tipo de movimiento abstracto | CUMPLE
+CP-45 Variacion abstracta | CUMPLE
+CP-46 Tipo dinamico de ubicaciones | CUMPLE
+CP-47 Descripciones polimorficas | CUMPLE
+CP-48 Registro de subtipos | CUMPLE
+CP-49 Ingreso con origen | CUMPLE
+CP-50 Retiro con destino | CUMPLE
+CP-51 Sobrecarga compatible | CUMPLE
+CP-52 Variaciones con signo | CUMPLE
+  INGRESO | variacion: 10 | 0001 | 05/12/2026 21:38:42 | INGRESO  | P1       | T1     | 10 | 0 -> 10 | Origen: Reposicion | Entrada
+  RETIRO | variacion: -4 | 0002 | 05/12/2026 21:38:42 | RETIRO   | P1       | T1     | 4 | 10 -> 6 | Destino: Entrega | Salida
+  INGRESO | variacion: 5 | 0003 | 05/12/2026 21:38:42 | INGRESO  | P1       | A1     | 5 | 0 -> 5 | Origen: No especificado | Entrada
+CP-53 Suma polimorfica | CUMPLE
+CP-54 Origen normalizado | CUMPLE
+CP-55 Destino normalizado | CUMPLE
+CP-56 Origen predeterminado | CUMPLE
+CP-57 Rechazo de origen vacio | CUMPLE
+CP-58 Rechazo de destino nulo | CUMPLE
+CP-59 Rechazos sin efectos | CUMPLE
+CP-60 Retiro compatible | CUMPLE
+CP-61 Consulta de ubicacion no modifica stock | CUMPLE
+CP-62 Codigo de ubicacion vacio | CUMPLE
+CP-63 Zona nula en constructor | CUMPLE
+CP-64 Horario vacio en constructor | CUMPLE
+FASE 5: INTERFACES Y CASTING
+CP-65 Reportable es interfaz | CUMPLE
+CP-66 Auditable es interfaz | CUMPLE
+CP-67 MovimientoReportable extiende Reportable | CUMPLE
+CP-68 Realizaciones directas Reportable | CUMPLE
+CP-69 Implementacion multiple MovimientoInventario | CUMPLE
+CP-70 Upcasting conserva identidad | CUMPLE
+CP-71 Preparacion de escenario | CUMPLE
+CP-72 Reporte producto | CUMPLE
+CP-73 Reporte tienda | CUMPLE
+CP-74 Reporte almacen | CUMPLE
+CP-75 Reporte existencia normal | CUMPLE
+CP-76 Reporte existencia alerta | CUMPLE
+CP-77 Coleccion por interfaz especializada | CUMPLE
+CP-78 Contrato heredado reporte ingreso | CUMPLE
+CP-79 Contrato heredado reporte retiro | CUMPLE
+CP-80 Suma mediante interfaz | CUMPLE
+CP-81 Busqueda mediante Auditable | CUMPLE
+CP-82 Dos contratos sobre el mismo objeto | CUMPLE
+CP-83 Operacion inexistente | CUMPLE
+CP-84 Downcasting tienda valido | CUMPLE
+CP-85 Downcasting almacen valido | CUMPLE
+CP-86 Tipos incompatibles controlados | CUMPLE
+CP-87 Ubicaciones inexistentes controladas | CUMPLE
+CP-88 Coleccion heterogenea completa | CUMPLE
+  REPORTE | P1 | Mesa | Comedor | Roble | S/ 200.00
+  REPORTE | T1 | Tienda | Tienda | Horario: 09:00 - 18:00
+  REPORTE | A1 | Almacen | Almacen | Zona: Zona B
+  REPORTE | P1 | T1 | Disponible: 6 | Minimo: 1 | NORMAL
+  REPORTE | P1 | A1 | Disponible: 0 | Minimo: 1 | ALERTA
+  REPORTE | 0001 | 05/12/2026 21:38:42 | INGRESO  | P1       | T1     | 10 | 0 -> 10 | Origen: Reposicion | Entrada
+  REPORTE | 0002 | 05/12/2026 21:38:42 | RETIRO   | P1       | T1     | 4 | 10 -> 6 | Destino: Entrega | Salida
+CP-89 Ligadura dinamica de reportes | CUMPLE
+CP-90 Copias de colecciones | CUMPLE
+CP-91 Consultas sin efectos secundarios | CUMPLE
+CP-92 Inventario vacio | CUMPLE
+FASE 6: INTEGRACION E INTEGRIDAD
+CP-93 Preparacion | CUMPLE
+CP-94 Estado inicial | CUMPLE
+CP-95 Ingreso integrado | CUMPLE
+CP-96 Estado anterior inalterado | CUMPLE
+CP-97 Retiro integrado | CUMPLE
+CP-98 Estado despues del retiro | CUMPLE
+CP-99 Rechazos preservan identidad e historial | CUMPLE
+CP-100 Configuracion minimo | CUMPLE
+CP-101 Umbral anterior preservado | CUMPLE
+CP-102 Configurar minimo no genera movimiento | CUMPLE
+CP-103 Minimo negativo e inexistentes rechazados | CUMPLE
+CP-104 Minimo cero permitido | CUMPLE
+CP-105 Ingreso en otra ubicacion | CUMPLE
+CP-106 Totales polimorficos integrados | CUMPLE
+CP-107 Reportes muestran estado vigente | CUMPLE
+CP-108 Historial consistente | CUMPLE
+CP-109 Clase final y campos finales | CUMPLE
+CP-110 Sin mutadores de existencias | CUMPLE
+FASE 7: AUDITORIA DE ENTRADAS Y CONSISTENCIA
+CP-111 Codigo de producto de control rechazado | CUMPLE
+CP-112 Codigo de ubicacion de control rechazado | CUMPLE
+CP-113 Texto de control interno rechazado | CUMPLE
+CP-114 Normalizacion Unicode al registrar y consultar | CUMPLE
+CP-115 Duplicados tras normalizacion | CUMPLE
+CP-116 Referencias nulas y vacias no identifican existencias | CUMPLE
+CP-117 Ingreso con espacios Unicode | CUMPLE
+CP-118 Origen y destino invalidos no modifican estado | CUMPLE
+CP-119 Rechazo de precios no finitos | CUMPLE
+CP-120 Rechazo de horario de control preserva valor | CUMPLE
+CP-121 Cantidades extremas invalidas sin efectos | CUMPLE
+CP-122 Umbral maximo y retiro exacto | CUMPLE
+CP-123 Filtro y total normalizan codigos | CUMPLE
+CP-124 Listas de consulta independientes | CUMPLE
+CP-125 Constructor rechaza movimiento incoherente | CUMPLE
+SECUENCIA | semilla=20261205 | pasos=1200 | aceptadas=957 | rechazadas=243 | movimientos=615 | saldo=1251
+CP-126 Secuencia reproducible de 1200 operaciones | CUMPLE
+--------------------------------
+TOTAL: 126 | CUMPLE: 126 | FALLA: 0
+BUILD SUCCESSFUL (total time: 0 seconds)

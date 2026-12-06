@@ -1,0 +1,34 @@
+run:
+EDEN CONTROL - UNIDAD III - DATOS FICTICIOS EN MEMORIA
+Esta aplicacion no registra ventas ni conserva datos al cerrar.
+
+==================================================
+                  EDEN CONTROL
+           SISTEMA DE INVENTARIO v3.0
+==================================================
+  CATALOGO DE PRODUCTOS
+  [01] Registrar mueble
+  [02] Consultar catalogo
+  [03] Buscar mueble por codigo
+
+  GESTION DE EXISTENCIAS
+  [04] Consultar stock por ubicacion
+  [05] Registrar ingreso de unidades
+  [06] Registrar retiro de unidades
+  [07] Reporte de stock bajo
+  [15] Configurar stock minimo
+
+  UBICACIONES Y MOVIMIENTOS
+  [08] Registrar ubicacion
+  [09] Historial de movimientos
+  [10] Movimientos por producto
+  [12] Consultar ubicacion especializada
+  [14] Consultar operacion por numero
+
+  REPORTES INTEGRADOS
+  [11] Resumen de entradas y salidas
+  [13] Reporte general del inventario
+
+  [00] Salir
+--------------------------------------------------
+Seleccione una opcion: 

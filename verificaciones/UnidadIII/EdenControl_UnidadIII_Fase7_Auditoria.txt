@@ -1,0 +1,43 @@
+AUDITORIA FASE 7 - EDENCONTROL
+Base original: EdenControl_UnidadIII_Fase6_Integrado.zip (sin modificar).
+
+Hallazgo reproducido antes de corregir:
+Codigo de control aceptado; longitud=0
+Ingreso con codigo null=true
+Origen de control aceptado=true
+Consulta P2 sin espacios Unicode=false
+
+Causa: isBlank() evaluaba el texto anterior a trim(); un caracter NUL no es
+espacio segun isBlank() pero trim() lo elimina. buscarStock convertia null en
+cadena vacia. trim() tampoco normalizaba espacios Java Unicode como U+2003.
+Correccion: strip() y validacion posterior, rechazo de caracteres de control
+restantes y separadores de linea; busqueda nula retorna null. Los textos
+validos conservan las operaciones de registro y consulta; las referencias
+invalidas retornan false en ingresar/retirar. No se promete normalizacion
+Unicode canonica ni la eliminacion de todos los caracteres Unicode invisibles.
+
+Pruebas: CP-111 a CP-118, CP-120 y CP-123 comprueban estas condiciones.
+CP-119, CP-121, CP-122, CP-124 y CP-125 amplian validaciones y limites.
+CP-126 contrasta la secuencia con matrices independientes de cantidades y
+minimos y comprueba cada estado, alerta, total, historial y variacion.
+La secuencia es una sola comprobacion de la bateria, no 1200 casos adicionales.
+
+Trazabilidad funcional (numeracion de opciones, no IDs nuevos de requisitos):
+01 Registrar mueble: CP-03/04/05/06/111/113/114/115; consola 01, adversa precios.
+02 Catalogo: consola 02, adversa duplicado; CP-124.
+03 Buscar mueble: CP-13/114; consola 03.
+04 Consultar stock: CP-07/09/39/116/126; consola 04.
+05 Ingreso: CP-08/12/40/49/95/117/118/121/126; consola 05.
+06 Retiro: CP-10/11/16/50/97/118/121/122/126; consola 06.
+07 Alertas: CP-14/101/104/122/126; consola 07.
+08 Registro ubicacion: CP-01/02/17/18/38/112/114/115; consola 08.
+09 Historial: CP-24 a CP-33/108/126; consola 09.
+10 Movimientos producto: CP-29/123; consola 10.
+11 Resumen: CP-53/80/106/126; consola 11.
+12 Consulta especializada: CP-84 a CP-87; consola 12.
+13 Reporte general: CP-72 a CP-76/88 a CP-91/107; consola 13.
+14 Consulta operacion: CP-81 a CP-83/123; consola 14.
+15 Configurar minimo: CP-15/100 a CP-104/122/126; consola 15.
+
+Pendiente: UML, correspondencia final Java-MDJ, capturas originales de NetBeans,
+repositorio y documentacion. Ver README para limitaciones de alcance.

@@ -1,0 +1,32 @@
+EDENCONTROL v3.0 | FASE 9 — AUDITORÍA JAVA–UML
+Fuentes: proyecto ZIP validado fase 7 y MDJ de fase 8. Sin modificación de fuentes.
+
+MÉTODO
+Extracción independiente de declaraciones con JavacTask y javax.lang.model (Java 21), no con el generador previo del MDJ. Se comparan nombres, tipos genéricos, modificadores, visibilidad, parámetros ordenados y retorno. Se excluyen main y PruebasInventario del modelo principal; los miembros heredados y el constructor implícito de Inventario no se duplican.
+
+RESULTADOS
+12 clasificadores: 9 clases (2 abstractas, 1 final), 3 interfaces.
+30 atributos: 21 final, 2 static (categorías solapadas).
+93 operaciones explícitas: 12 constructores, 81 métodos, 105 parámetros de entrada, 81 retornos (incluido void).
+7 operaciones abstractas: 3 de clases y 4 de interfaces. 5 métodos estáticos.
+18 relaciones: 4 asociaciones, 2 agregaciones, 2 composiciones, 4 generalizaciones de clases, 5 realizaciones, 1 generalización de interfaces.
+7 diagramas: extremos de conectores y compartimentos visibles comprobados.
+1582 identificadores únicos; 3872 referencias resueltas; 0 referencias rotas.
+261 comprobaciones de correspondencia estructural agrupadas; 261 coincidentes; 0 diferencias.
+Compilación limpia: javac --release 21 -Xlint:all -Werror.
+Batería Java nuevamente ejecutada: 126/126; CP-126 1200 operaciones.
+
+SEMÁNTICA DE RELACIONES
+StockUbicacion y MovimientoInventario conservan referencias obligatorias a ProductoMuebleria y Ubicacion (cada registro: 1 producto y 1 ubicación). El otro extremo admite 0..* registros.
+Inventario agrega productos y ubicaciones suministrados externamente, por lo que pueden compartirse entre inventarios; cada inventario mantiene 0..* de cada uno.
+Inventario crea y administra internamente existencias y movimientos; se modela composición como propiedad lógica de los registros vigentes. La sustitución de estados no implica destrucción inmediata del objeto anterior: las referencias externas pueden conservarlo. No es una demostración de ciclo de vida físico, ni de inmutabilidad profunda.
+Las multiplicidades y la propiedad se revisan contra el diseño y las operaciones del código, no se deducen automáticamente solo de las firmas Java.
+
+PRECISIONES
+Inventario cuenta con constructor público implícito sin parámetros, generado por Java. No aparece en las 93 operaciones explícitas. No es una discrepancia de las declaraciones de fuente.
+La validación es estructural y semántica; no equivale a apertura/renderizado nativo de StarUML. Pendiente confirmación visual del usuario y exportaciones SVG auténticas (fase 10). Las vistas preliminares no sustituyen dichas exportaciones.
+Sin modificación del código Java, MDJ ni GitHub.
+
+HUELLAS SHA-256
+EdenControl_UnidadIII_Fase7_Validado.zip: 51219c37d66e5f13698a716bb8c5d4979ea20489cd9e656fc72653b1b3227f41
+EdenControl_UnidadIII.mdj: 5ad2abd743bab9408aae4153586ed0f60477b1c81a56ef54f7ba8e392953c680
