@@ -49,7 +49,7 @@ Aplicación de consola para una mueblería con múltiples ubicaciones. Integra e
 | :--- | :--- | ---: | ---: | ---: | :--- |
 | [`v1.0`](https://github.com/roblesluisalexis56-commits/EdenControl/tree/v1.0) | I | 4 | 7 | 16 | Fundamentos, encapsulamiento y modelado inicial. |
 | [`v2.0`](https://github.com/roblesluisalexis56-commits/EdenControl/tree/v2.0) | II | 9 | 10 | 40 | Asociación, agregación, composición, herencia y sobreescritura. |
-| v3.0 (objetivo de publicación) | III | 9 | 15 | 126 | Abstracción, interfaces, polimorfismo, casting e integración. |
+[`v3.0`](https://github.com/roblesluisalexis56-commits/EdenControl/tree/v3.0) | III | 9 | 15 | 126 | Abstracción, interfaces, polimorfismo, casting e integración. |
 
 Las versiones I y II fueron incorporadas retrospectivamente al repositorio para documentar la evolución. Los cambios de la Unidad III se incorporan a partir del producto desarrollado y auditado; los commits de incorporación no representan fechas originales de cada etapa ni atribuyen contribuciones individuales.
 
