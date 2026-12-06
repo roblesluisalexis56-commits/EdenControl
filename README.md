@@ -5,51 +5,84 @@ Java 21 · Apache NetBeans · StarUML
 
 ## Descripción
 
-EdenControl es un sistema de gestión de inventario para una mueblería con múltiples ubicaciones. Permite administrar productos, controlar existencias y registrar movimientos mediante los principios de la programación orientada a objetos.
+Aplicación de consola para una mueblería con múltiples ubicaciones. Integra el catálogo, el control de existencias y el historial de movimientos, aplicando los contenidos de programación orientada a objetos de las tres unidades. Los datos de demostración son ficticios y se mantienen en memoria.
 
-## Estado del proyecto
+## Estado técnico de la Unidad III
 
 | Indicador | Resultado |
 | :--- | :--- |
-| Clases principales | 9 |
-| Funcionalidades | 10 |
-| Jerarquías de herencia | 2 |
-| Pruebas aprobadas | 40/40 |
+| Clases principales (incluye coordinadora) | 9 |
+| Archivos Java (incluye interfaces y auxiliares) | 14 |
+| Clases abstractas | 2 |
+| Interfaces | 3 |
+| Funcionalidades | 15 |
+| Clasificadores UML | 12 |
+| Relaciones UML | 18 |
+| Vistas StarUML | 7 |
+| Pruebas aprobadas | 126/126 |
+| Controles de correspondencia Java–UML | 261/261 |
 
 ## Funcionalidades
 
-- Registro, búsqueda y consulta de muebles.
-- Consulta de existencias por ubicación.
-- Registro de ingresos y retiros.
-- Alertas de stock bajo.
-- Registro de tiendas y almacenes.
-- Historial de movimientos.
-- Consulta de movimientos por producto.
+| Opción | Función |
+| :---: | :--- |
+| 01 | Registrar mueble |
+| 02 | Consultar catálogo |
+| 03 | Buscar mueble por código |
+| 04 | Consultar stock por ubicación |
+| 05 | Registrar ingreso de unidades y origen |
+| 06 | Registrar retiro de unidades y destino |
+| 07 | Reporte de stock bajo |
+| 08 | Registrar ubicación |
+| 09 | Historial de movimientos |
+| 10 | Movimientos por producto |
+| 11 | Resumen de entradas y salidas |
+| 12 | Consultar ubicación especializada |
+| 13 | Reporte general del inventario |
+| 14 | Consultar operación por número |
+| 15 | Configurar stock mínimo |
+| 00 | Salir |
 
 ## Evolución del proyecto
 
-| Versión | Unidad | Contenidos |
-| :--- | :--- | :--- |
-| `v1.0` | Unidad I | Fundamentos, encapsulamiento y modelado inicial de clases. |
-| `v2.0` | Unidad II | Asociación, agregación, composición, herencia y sobreescritura. |
+| Versión | Unidad | Clases principales | Funciones | Pruebas | Contenidos |
+| :--- | :--- | ---: | ---: | ---: | :--- |
+| [`v1.0`](https://github.com/roblesluisalexis56-commits/EdenControl/tree/v1.0) | I | 4 | 7 | 16 | Fundamentos, encapsulamiento y modelado inicial. |
+| [`v2.0`](https://github.com/roblesluisalexis56-commits/EdenControl/tree/v2.0) | II | 9 | 10 | 40 | Asociación, agregación, composición, herencia y sobreescritura. |
+| v3.0 (objetivo de publicación) | III | 9 | 15 | 126 | Abstracción, interfaces, polimorfismo, casting e integración. |
 
-Las versiones correspondientes a ambas unidades fueron incorporadas retrospectivamente al repositorio para documentar su evolución y conservar sus respectivos avances.
+Las versiones I y II fueron incorporadas retrospectivamente al repositorio para documentar la evolución. Los cambios de la Unidad III se incorporan a partir del producto desarrollado y auditado; los commits de incorporación no representan fechas originales de cada etapa ni atribuyen contribuciones individuales.
 
 ## Organización
 
 - `src/edencontrol`: código fuente Java.
 - `nbproject`: configuración de NetBeans.
-- `uml`: modelo editable de StarUML.
-- `evidencias`: diagramas, capturas y resultados de pruebas.
+- `uml/EdenControl_UnidadIII.mdj`: modelo editable final.
+- `evidencias/UnidadIII`: exportaciones SVG, capturas originales y registros de la Unidad III.
+- `verificaciones/UnidadIII`: auditorías técnicas y ejecución independiente.
+
+Los archivos históricos y las etiquetas anteriores se conservan.
 
 ## Ejecución
 
 1. Descargar o clonar el repositorio.
-2. Abrir el proyecto en Apache NetBeans.
+2. Abrir la carpeta del repositorio como proyecto en Apache NetBeans.
 3. Configurar JDK 21.
-4. Ejecutar el proyecto mediante `F6`.
+4. Ejecutar el proyecto con `F6`.
 
-Para ejecutar las pruebas, abrir `PruebasInventario.java` y presionar `Shift + F6`.
+Para las pruebas, abrir `PruebasInventario.java` y presionar `Shift + F6`. Alternativamente, desde la raíz y con Ant y JDK 21 instalados:
+
+```bash
+ant clean jar
+java -jar dist/EdenControl_UnidadIII.jar
+java -cp dist/EdenControl_UnidadIII.jar edencontrol.PruebasInventario
+```
+
+Resultado comprobado: `TOTAL: 126 | CUMPLE: 126 | FALLA: 0`. CP-126 ejecuta 1200 operaciones reproducibles (semilla 20261205): 957 aceptadas, 243 rechazadas correctamente, 615 movimientos y saldo acumulado de 1251 unidades.
+
+## Alcance y limitaciones
+
+Aplicación de consola monohilo, sin base de datos, persistencia, ventas ni transferencias. Las cantidades de cada estado de existencias no se modifican directamente; los objetos asociados no son profundamente inmutables. Los horarios son descriptivos y los precios utilizan `double`. Las pruebas aprobadas no representan una medición de cobertura completa.
 
 ## Contexto académico
 

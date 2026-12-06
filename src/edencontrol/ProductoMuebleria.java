@@ -1,7 +1,7 @@
 package edencontrol;
 
 /** Producto y variante comercial individualizable en el inventario. */
-public class ProductoMuebleria {
+public class ProductoMuebleria implements Reportable {
     private final String codigo;
     private String nombre;
     private String categoria;
@@ -32,10 +32,12 @@ public class ProductoMuebleria {
     }
 
     private static String obligatorio(String valor, String campo) {
-        if (valor == null || valor.isBlank()) {
+        String limpio = valor == null ? "" : valor.strip();
+        if (limpio.isEmpty() || limpio.codePoints().anyMatch(c ->
+                Character.isISOControl(c) || c == 0x2028 || c == 0x2029)) {
             throw new IllegalArgumentException("El " + campo + " es obligatorio.");
         }
-        return valor.trim();
+        return limpio;
     }
 
     private static void validarPrecio(double valor) {
@@ -61,5 +63,9 @@ public class ProductoMuebleria {
     public String ficha() {
         return codigo + " | " + nombre + " | " + categoria + " | "
              + color + " | S/ " + String.format(java.util.Locale.US, "%.2f", precioVenta);
+    }
+    @Override
+    public String generarReporte() {
+        return ficha();
     }
 }

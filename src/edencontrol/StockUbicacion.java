@@ -1,12 +1,12 @@
 package edencontrol;
 
-/** Existencia de una variante especifica en un lugar determinado. */
-public class StockUbicacion {
+/** Estado de cantidades inalterables para un producto y una ubicacion. */
+public final class StockUbicacion implements Reportable {
     public static final int STOCK_MINIMO_PREDETERMINADO = 1;
     private final ProductoMuebleria producto;
     private final Ubicacion ubicacion;
-    private int cantidadDisponible;
-    private int stockMinimo;
+    private final int cantidadDisponible;
+    private final int stockMinimo;
 
     StockUbicacion(ProductoMuebleria producto, Ubicacion ubicacion) {
         this(producto, ubicacion, 0, STOCK_MINIMO_PREDETERMINADO);
@@ -31,22 +31,11 @@ public class StockUbicacion {
     public int getCantidadDisponible() { return cantidadDisponible; }
     public int getStockMinimo() { return stockMinimo; }
 
-    void setStockMinimo(int minimo) {
-        if (minimo < 0) throw new IllegalArgumentException("El minimo no puede ser negativo.");
-        this.stockMinimo = minimo;
-    }
-
-    boolean ingresar(int cantidad) {
-        if (cantidad <= 0 || cantidad > Integer.MAX_VALUE - cantidadDisponible) return false;
-        cantidadDisponible += cantidad;
-        return true;
-    }
-
-    boolean retirar(int cantidad) {
-        if (cantidad <= 0 || cantidad > cantidadDisponible) return false;
-        cantidadDisponible -= cantidad;
-        return true;
-    }
-
     public boolean estaEnAlerta() { return cantidadDisponible <= stockMinimo; }
+    @Override
+    public String generarReporte() {
+        return producto.getCodigo() + " | " + ubicacion.getCodigo()
+                + " | Disponible: " + cantidadDisponible + " | Minimo: " + stockMinimo
+                + (estaEnAlerta() ? " | ALERTA" : " | NORMAL");
+    }
 }

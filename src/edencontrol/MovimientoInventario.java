@@ -4,7 +4,7 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 
 /** Registro no editable de una operacion de inventario. */
-public class MovimientoInventario {
+public abstract class MovimientoInventario implements MovimientoReportable, Auditable {
     private final long numero;
     private final LocalDateTime fechaHora;
     private final ProductoMuebleria producto;
@@ -30,14 +30,29 @@ public class MovimientoInventario {
         this.stockPosterior = stockPosterior;
     }
 
+    @Override
     public long getNumero() { return numero; }
+    @Override
     public LocalDateTime getFechaHora() { return fechaHora; }
     public ProductoMuebleria getProducto() { return producto; }
     public Ubicacion getUbicacion() { return ubicacion; }
     public int getCantidad() { return cantidad; }
     public int getStockAnterior() { return stockAnterior; }
     public int getStockPosterior() { return stockPosterior; }
-    public String getTipo() { return "MOVIMIENTO"; }
+    public abstract String getTipo();
+
+    /** Variacion con signo: positiva para ingresos y negativa para retiros. */
+    @Override
+    public abstract int variacionStock();
+
+    protected static String validarReferencia(String valor, String campo) {
+        String limpio = valor == null ? "" : valor.strip();
+        if (limpio.isEmpty() || limpio.codePoints().anyMatch(c ->
+                Character.isISOControl(c) || c == 0x2028 || c == 0x2029)) {
+            throw new IllegalArgumentException("El " + campo + " es obligatorio.");
+        }
+        return limpio;
+    }
 
     protected String datosBase() {
         return String.format("%04d | %s | %-8s | %-8s | %-6s | %d | %d -> %d",
@@ -47,4 +62,7 @@ public class MovimientoInventario {
     }
 
     public String detalle() { return datosBase(); }
+
+    @Override
+    public String generarReporte() { return detalle(); }
 }

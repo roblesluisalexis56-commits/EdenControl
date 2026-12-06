@@ -5,8 +5,8 @@ public class Tienda extends Ubicacion {
     private String horarioAtencion;
 
     public Tienda(String codigo, String nombre, String horarioAtencion) {
-        super(codigo, nombre, "Tienda");
-        setHorarioAtencion(horarioAtencion);
+        super(codigo, nombre);
+        this.horarioAtencion = obligatorio(horarioAtencion, "horario de atencion");
     }
 
     public String getHorarioAtencion() { return horarioAtencion; }
@@ -14,6 +14,9 @@ public class Tienda extends Ubicacion {
     public void setHorarioAtencion(String horarioAtencion) {
         this.horarioAtencion = obligatorio(horarioAtencion, "horario de atencion");
     }
+
+    @Override
+    public String getTipo() { return "Tienda"; }
 
     @Override
     public String descripcion() {
